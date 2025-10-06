@@ -1,0 +1,10002 @@
+[
+  {
+    "word": "apple",
+    "language": "en"
+  },
+  {
+    "word": "house",
+    "language": "en"
+  },
+  {
+    "word": "book",
+    "language": "en"
+  },
+  {
+    "word": "tree",
+    "language": "en"
+  },
+  {
+    "word": "river",
+    "language": "en"
+  },
+  {
+    "word": "mountain",
+    "language": "en"
+  },
+  {
+    "word": "ocean",
+    "language": "en"
+  },
+  {
+    "word": "sky",
+    "language": "en"
+  },
+  {
+    "word": "bread",
+    "language": "en"
+  },
+  {
+    "word": "school",
+    "language": "en"
+  },
+  {
+    "word": "city",
+    "language": "en"
+  },
+  {
+    "word": "village",
+    "language": "en"
+  },
+  {
+    "word": "road",
+    "language": "en"
+  },
+  {
+    "word": "car",
+    "language": "en"
+  },
+  {
+    "word": "train",
+    "language": "en"
+  },
+  {
+    "word": "airplane",
+    "language": "en"
+  },
+  {
+    "word": "computer",
+    "language": "en"
+  },
+  {
+    "word": "phone",
+    "language": "en"
+  },
+  {
+    "word": "music",
+    "language": "en"
+  },
+  {
+    "word": "movie",
+    "language": "en"
+  },
+  {
+    "word": "friend",
+    "language": "en"
+  },
+  {
+    "word": "family",
+    "language": "en"
+  },
+  {
+    "word": "garden",
+    "language": "en"
+  },
+  {
+    "word": "flower",
+    "language": "en"
+  },
+  {
+    "word": "sun",
+    "language": "en"
+  },
+  {
+    "word": "moon",
+    "language": "en"
+  },
+  {
+    "word": "star",
+    "language": "en"
+  },
+  {
+    "word": "cloud",
+    "language": "en"
+  },
+  {
+    "word": "rain",
+    "language": "en"
+  },
+  {
+    "word": "snow",
+    "language": "en"
+  },
+  {
+    "word": "wind",
+    "language": "en"
+  },
+  {
+    "word": "fire",
+    "language": "en"
+  },
+  {
+    "word": "earth",
+    "language": "en"
+  },
+  {
+    "word": "water",
+    "language": "en"
+  },
+  {
+    "word": "time",
+    "language": "en"
+  },
+  {
+    "word": "day",
+    "language": "en"
+  },
+  {
+    "word": "night",
+    "language": "en"
+  },
+  {
+    "word": "dream",
+    "language": "en"
+  },
+  {
+    "word": "work",
+    "language": "en"
+  },
+  {
+    "word": "play",
+    "language": "en"
+  },
+  {
+    "word": "keyboard",
+    "language": "en"
+  },
+  {
+    "word": "laptop",
+    "language": "en"
+  },
+  {
+    "word": "mouse",
+    "language": "en"
+  },
+  {
+    "word": "bottle",
+    "language": "en"
+  },
+  {
+    "word": "coffee",
+    "language": "en"
+  },
+  {
+    "word": "tea",
+    "language": "en"
+  },
+  {
+    "word": "sugar",
+    "language": "en"
+  },
+  {
+    "word": "salt",
+    "language": "en"
+  },
+  {
+    "word": "pepper",
+    "language": "en"
+  },
+  {
+    "word": "cheese",
+    "language": "en"
+  },
+  {
+    "word": "butter",
+    "language": "en"
+  },
+  {
+    "word": "milk",
+    "language": "en"
+  },
+  {
+    "word": "egg",
+    "language": "en"
+  },
+  {
+    "word": "chicken",
+    "language": "en"
+  },
+  {
+    "word": "beef",
+    "language": "en"
+  },
+  {
+    "word": "fish",
+    "language": "en"
+  },
+  {
+    "word": "bicycle",
+    "language": "en"
+  },
+  {
+    "word": "forest",
+    "language": "en"
+  },
+  {
+    "word": "desert",
+    "language": "en"
+  },
+  {
+    "word": "island",
+    "language": "en"
+  },
+  {
+    "word": "window",
+    "language": "en"
+  },
+  {
+    "word": "bridge",
+    "language": "en"
+  },
+  {
+    "word": "street",
+    "language": "en"
+  },
+  {
+    "word": "market",
+    "language": "en"
+  },
+  {
+    "word": "square",
+    "language": "en"
+  },
+  {
+    "word": "library",
+    "language": "en"
+  },
+  {
+    "word": "museum",
+    "language": "en"
+  },
+  {
+    "word": "hospital",
+    "language": "en"
+  },
+  {
+    "word": "station",
+    "language": "en"
+  },
+  {
+    "word": "airport",
+    "language": "en"
+  },
+  {
+    "word": "harbor",
+    "language": "en"
+  },
+  {
+    "word": "park",
+    "language": "en"
+  },
+  {
+    "word": "castle",
+    "language": "en"
+  },
+  {
+    "word": "tower",
+    "language": "en"
+  },
+  {
+    "word": "church",
+    "language": "en"
+  },
+  {
+    "word": "temple",
+    "language": "en"
+  },
+  {
+    "word": "beach",
+    "language": "en"
+  },
+  {
+    "word": "shore",
+    "language": "en"
+  },
+  {
+    "word": "valley",
+    "language": "en"
+  },
+  {
+    "word": "hill",
+    "language": "en"
+  },
+  {
+    "word": "stone",
+    "language": "en"
+  },
+  {
+    "word": "wood",
+    "language": "en"
+  },
+  {
+    "word": "metal",
+    "language": "en"
+  },
+  {
+    "word": "glass",
+    "language": "en"
+  },
+  {
+    "word": "paper",
+    "language": "en"
+  },
+  {
+    "word": "letter",
+    "language": "en"
+  },
+  {
+    "word": "page",
+    "language": "en"
+  },
+  {
+    "word": "chapter",
+    "language": "en"
+  },
+  {
+    "word": "story",
+    "language": "en"
+  },
+  {
+    "word": "poem",
+    "language": "en"
+  },
+  {
+    "word": "song",
+    "language": "en"
+  },
+  {
+    "word": "voice",
+    "language": "en"
+  },
+  {
+    "word": "language",
+    "language": "en"
+  },
+  {
+    "word": "word",
+    "language": "en"
+  },
+  {
+    "word": "sentence",
+    "language": "en"
+  },
+  {
+    "word": "speaker",
+    "language": "en"
+  },
+  {
+    "word": "writer",
+    "language": "en"
+  },
+  {
+    "word": "reader",
+    "language": "en"
+  },
+  {
+    "word": "teacher",
+    "language": "en"
+  },
+  {
+    "word": "student",
+    "language": "en"
+  },
+  {
+    "word": "doctor",
+    "language": "en"
+  },
+  {
+    "word": "nurse",
+    "language": "en"
+  },
+  {
+    "word": "engineer",
+    "language": "en"
+  },
+  {
+    "word": "designer",
+    "language": "en"
+  },
+  {
+    "word": "developer",
+    "language": "en"
+  },
+  {
+    "word": "artist",
+    "language": "en"
+  },
+  {
+    "word": "painter",
+    "language": "en"
+  },
+  {
+    "word": "driver",
+    "language": "en"
+  },
+  {
+    "word": "pilot",
+    "language": "en"
+  },
+  {
+    "word": "sailor",
+    "language": "en"
+  },
+  {
+    "word": "farmer",
+    "language": "en"
+  },
+  {
+    "word": "baker",
+    "language": "en"
+  },
+  {
+    "word": "butcher",
+    "language": "en"
+  },
+  {
+    "word": "chef",
+    "language": "en"
+  },
+  {
+    "word": "waiter",
+    "language": "en"
+  },
+  {
+    "word": "actor",
+    "language": "en"
+  },
+  {
+    "word": "singer",
+    "language": "en"
+  },
+  {
+    "word": "dancer",
+    "language": "en"
+  },
+  {
+    "word": "athlete",
+    "language": "en"
+  },
+  {
+    "word": "ball",
+    "language": "en"
+  },
+  {
+    "word": "game",
+    "language": "en"
+  },
+  {
+    "word": "team",
+    "language": "en"
+  },
+  {
+    "word": "match",
+    "language": "en"
+  },
+  {
+    "word": "score",
+    "language": "en"
+  },
+  {
+    "word": "goal",
+    "language": "en"
+  },
+  {
+    "word": "field",
+    "language": "en"
+  },
+  {
+    "word": "court",
+    "language": "en"
+  },
+  {
+    "word": "ring",
+    "language": "en"
+  },
+  {
+    "word": "track",
+    "language": "en"
+  },
+  {
+    "word": "gym",
+    "language": "en"
+  },
+  {
+    "word": "stadium",
+    "language": "en"
+  },
+  {
+    "word": "ticket",
+    "language": "en"
+  },
+  {
+    "word": "bench",
+    "language": "en"
+  },
+  {
+    "word": "referee",
+    "language": "en"
+  },
+  {
+    "word": "coach",
+    "language": "en"
+  },
+  {
+    "word": "practice",
+    "language": "en"
+  },
+  {
+    "word": "victory",
+    "language": "en"
+  },
+  {
+    "word": "defeat",
+    "language": "en"
+  },
+  {
+    "word": "trophy",
+    "language": "en"
+  },
+  {
+    "word": "tablet",
+    "language": "en"
+  },
+  {
+    "word": "printer",
+    "language": "en"
+  },
+  {
+    "word": "screen",
+    "language": "en"
+  },
+  {
+    "word": "cable",
+    "language": "en"
+  },
+  {
+    "word": "charger",
+    "language": "en"
+  },
+  {
+    "word": "battery",
+    "language": "en"
+  },
+  {
+    "word": "adapter",
+    "language": "en"
+  },
+  {
+    "word": "router",
+    "language": "en"
+  },
+  {
+    "word": "server",
+    "language": "en"
+  },
+  {
+    "word": "network",
+    "language": "en"
+  },
+  {
+    "word": "keyboardist",
+    "language": "en"
+  },
+  {
+    "word": "composer",
+    "language": "en"
+  },
+  {
+    "word": "piano",
+    "language": "en"
+  },
+  {
+    "word": "guitar",
+    "language": "en"
+  },
+  {
+    "word": "drum",
+    "language": "en"
+  },
+  {
+    "word": "violin",
+    "language": "en"
+  },
+  {
+    "word": "trumpet",
+    "language": "en"
+  },
+  {
+    "word": "flute",
+    "language": "en"
+  },
+  {
+    "word": "cello",
+    "language": "en"
+  },
+  {
+    "word": "painting",
+    "language": "en"
+  },
+  {
+    "word": "sculpture",
+    "language": "en"
+  },
+  {
+    "word": "drawing",
+    "language": "en"
+  },
+  {
+    "word": "photography",
+    "language": "en"
+  },
+  {
+    "word": "cinema",
+    "language": "en"
+  },
+  {
+    "word": "theater",
+    "language": "en"
+  },
+  {
+    "word": "novel",
+    "language": "en"
+  },
+  {
+    "word": "magazine",
+    "language": "en"
+  },
+  {
+    "word": "newspaper",
+    "language": "en"
+  },
+  {
+    "word": "article",
+    "language": "en"
+  },
+  {
+    "word": "editor",
+    "language": "en"
+  },
+  {
+    "word": "journalist",
+    "language": "en"
+  },
+  {
+    "word": "camera",
+    "language": "en"
+  },
+  {
+    "word": "lens",
+    "language": "en"
+  },
+  {
+    "word": "tripod",
+    "language": "en"
+  },
+  {
+    "word": "filter",
+    "language": "en"
+  },
+  {
+    "word": "flash",
+    "language": "en"
+  },
+  {
+    "word": "studio",
+    "language": "en"
+  },
+  {
+    "word": "gallery",
+    "language": "en"
+  },
+  {
+    "word": "befi",
+    "language": "en"
+  },
+  {
+    "word": "duco",
+    "language": "en"
+  },
+  {
+    "word": "tuca",
+    "language": "en"
+  },
+  {
+    "word": "bibeca",
+    "language": "en"
+  },
+  {
+    "word": "duti",
+    "language": "en"
+  },
+  {
+    "word": "nadi",
+    "language": "en"
+  },
+  {
+    "word": "duroni",
+    "language": "en"
+  },
+  {
+    "word": "bada",
+    "language": "en"
+  },
+  {
+    "word": "leficu",
+    "language": "en"
+  },
+  {
+    "word": "lece",
+    "language": "en"
+  },
+  {
+    "word": "luce",
+    "language": "en"
+  },
+  {
+    "word": "lino",
+    "language": "en"
+  },
+  {
+    "word": "biru",
+    "language": "en"
+  },
+  {
+    "word": "luca",
+    "language": "en"
+  },
+  {
+    "word": "nulo",
+    "language": "en"
+  },
+  {
+    "word": "bubi",
+    "language": "en"
+  },
+  {
+    "word": "foca",
+    "language": "en"
+  },
+  {
+    "word": "celu",
+    "language": "en"
+  },
+  {
+    "word": "rulo",
+    "language": "en"
+  },
+  {
+    "word": "loli",
+    "language": "en"
+  },
+  {
+    "word": "fibu",
+    "language": "en"
+  },
+  {
+    "word": "tufa",
+    "language": "en"
+  },
+  {
+    "word": "rulu",
+    "language": "en"
+  },
+  {
+    "word": "nadu",
+    "language": "en"
+  },
+  {
+    "word": "bodu",
+    "language": "en"
+  },
+  {
+    "word": "lara",
+    "language": "en"
+  },
+  {
+    "word": "budo",
+    "language": "en"
+  },
+  {
+    "word": "dote",
+    "language": "en"
+  },
+  {
+    "word": "rucufe",
+    "language": "en"
+  },
+  {
+    "word": "fana",
+    "language": "en"
+  },
+  {
+    "word": "niri",
+    "language": "en"
+  },
+  {
+    "word": "loduco",
+    "language": "en"
+  },
+  {
+    "word": "caboci",
+    "language": "en"
+  },
+  {
+    "word": "dari",
+    "language": "en"
+  },
+  {
+    "word": "lulu",
+    "language": "en"
+  },
+  {
+    "word": "tofena",
+    "language": "en"
+  },
+  {
+    "word": "citu",
+    "language": "en"
+  },
+  {
+    "word": "leci",
+    "language": "en"
+  },
+  {
+    "word": "rida",
+    "language": "en"
+  },
+  {
+    "word": "bafeti",
+    "language": "en"
+  },
+  {
+    "word": "tice",
+    "language": "en"
+  },
+  {
+    "word": "tino",
+    "language": "en"
+  },
+  {
+    "word": "culo",
+    "language": "en"
+  },
+  {
+    "word": "tuto",
+    "language": "en"
+  },
+  {
+    "word": "nola",
+    "language": "en"
+  },
+  {
+    "word": "becilo",
+    "language": "en"
+  },
+  {
+    "word": "fabo",
+    "language": "en"
+  },
+  {
+    "word": "neca",
+    "language": "en"
+  },
+  {
+    "word": "tebu",
+    "language": "en"
+  },
+  {
+    "word": "cota",
+    "language": "en"
+  },
+  {
+    "word": "feto",
+    "language": "en"
+  },
+  {
+    "word": "dotudi",
+    "language": "en"
+  },
+  {
+    "word": "ralo",
+    "language": "en"
+  },
+  {
+    "word": "toroci",
+    "language": "en"
+  },
+  {
+    "word": "dubu",
+    "language": "en"
+  },
+  {
+    "word": "beni",
+    "language": "en"
+  },
+  {
+    "word": "nidu",
+    "language": "en"
+  },
+  {
+    "word": "bubo",
+    "language": "en"
+  },
+  {
+    "word": "buti",
+    "language": "en"
+  },
+  {
+    "word": "fite",
+    "language": "en"
+  },
+  {
+    "word": "tuco",
+    "language": "en"
+  },
+  {
+    "word": "fatare",
+    "language": "en"
+  },
+  {
+    "word": "cece",
+    "language": "en"
+  },
+  {
+    "word": "lirire",
+    "language": "en"
+  },
+  {
+    "word": "bocebo",
+    "language": "en"
+  },
+  {
+    "word": "lecefa",
+    "language": "en"
+  },
+  {
+    "word": "ditu",
+    "language": "en"
+  },
+  {
+    "word": "coride",
+    "language": "en"
+  },
+  {
+    "word": "rufa",
+    "language": "en"
+  },
+  {
+    "word": "rona",
+    "language": "en"
+  },
+  {
+    "word": "botu",
+    "language": "en"
+  },
+  {
+    "word": "cafa",
+    "language": "en"
+  },
+  {
+    "word": "rete",
+    "language": "en"
+  },
+  {
+    "word": "dorabo",
+    "language": "en"
+  },
+  {
+    "word": "luba",
+    "language": "en"
+  },
+  {
+    "word": "ferufo",
+    "language": "en"
+  },
+  {
+    "word": "natecu",
+    "language": "en"
+  },
+  {
+    "word": "fodo",
+    "language": "en"
+  },
+  {
+    "word": "nitu",
+    "language": "en"
+  },
+  {
+    "word": "labo",
+    "language": "en"
+  },
+  {
+    "word": "nita",
+    "language": "en"
+  },
+  {
+    "word": "boti",
+    "language": "en"
+  },
+  {
+    "word": "debu",
+    "language": "en"
+  },
+  {
+    "word": "fara",
+    "language": "en"
+  },
+  {
+    "word": "nefa",
+    "language": "en"
+  },
+  {
+    "word": "nuca",
+    "language": "en"
+  },
+  {
+    "word": "nineto",
+    "language": "en"
+  },
+  {
+    "word": "fedo",
+    "language": "en"
+  },
+  {
+    "word": "fafe",
+    "language": "en"
+  },
+  {
+    "word": "cofuru",
+    "language": "en"
+  },
+  {
+    "word": "buba",
+    "language": "en"
+  },
+  {
+    "word": "nunece",
+    "language": "en"
+  },
+  {
+    "word": "tudo",
+    "language": "en"
+  },
+  {
+    "word": "coli",
+    "language": "en"
+  },
+  {
+    "word": "falo",
+    "language": "en"
+  },
+  {
+    "word": "daro",
+    "language": "en"
+  },
+  {
+    "word": "nuto",
+    "language": "en"
+  },
+  {
+    "word": "nafu",
+    "language": "en"
+  },
+  {
+    "word": "cofe",
+    "language": "en"
+  },
+  {
+    "word": "cena",
+    "language": "en"
+  },
+  {
+    "word": "fifo",
+    "language": "en"
+  },
+  {
+    "word": "ledo",
+    "language": "en"
+  },
+  {
+    "word": "tite",
+    "language": "en"
+  },
+  {
+    "word": "boca",
+    "language": "en"
+  },
+  {
+    "word": "fibiba",
+    "language": "en"
+  },
+  {
+    "word": "nabaci",
+    "language": "en"
+  },
+  {
+    "word": "cutu",
+    "language": "en"
+  },
+  {
+    "word": "loni",
+    "language": "en"
+  },
+  {
+    "word": "rico",
+    "language": "en"
+  },
+  {
+    "word": "fulo",
+    "language": "en"
+  },
+  {
+    "word": "lido",
+    "language": "en"
+  },
+  {
+    "word": "celi",
+    "language": "en"
+  },
+  {
+    "word": "nucufa",
+    "language": "en"
+  },
+  {
+    "word": "dere",
+    "language": "en"
+  },
+  {
+    "word": "dele",
+    "language": "en"
+  },
+  {
+    "word": "fafida",
+    "language": "en"
+  },
+  {
+    "word": "lubi",
+    "language": "en"
+  },
+  {
+    "word": "dudiru",
+    "language": "en"
+  },
+  {
+    "word": "fudu",
+    "language": "en"
+  },
+  {
+    "word": "bedi",
+    "language": "en"
+  },
+  {
+    "word": "lefibu",
+    "language": "en"
+  },
+  {
+    "word": "liti",
+    "language": "en"
+  },
+  {
+    "word": "tulebe",
+    "language": "en"
+  },
+  {
+    "word": "fede",
+    "language": "en"
+  },
+  {
+    "word": "bice",
+    "language": "en"
+  },
+  {
+    "word": "lilari",
+    "language": "en"
+  },
+  {
+    "word": "lune",
+    "language": "en"
+  },
+  {
+    "word": "febi",
+    "language": "en"
+  },
+  {
+    "word": "batotu",
+    "language": "en"
+  },
+  {
+    "word": "lori",
+    "language": "en"
+  },
+  {
+    "word": "lenu",
+    "language": "en"
+  },
+  {
+    "word": "cifu",
+    "language": "en"
+  },
+  {
+    "word": "rela",
+    "language": "en"
+  },
+  {
+    "word": "fonaco",
+    "language": "en"
+  },
+  {
+    "word": "relu",
+    "language": "en"
+  },
+  {
+    "word": "nune",
+    "language": "en"
+  },
+  {
+    "word": "rana",
+    "language": "en"
+  },
+  {
+    "word": "fufo",
+    "language": "en"
+  },
+  {
+    "word": "rini",
+    "language": "en"
+  },
+  {
+    "word": "ruro",
+    "language": "en"
+  },
+  {
+    "word": "dotita",
+    "language": "en"
+  },
+  {
+    "word": "cafo",
+    "language": "en"
+  },
+  {
+    "word": "dudi",
+    "language": "en"
+  },
+  {
+    "word": "bebi",
+    "language": "en"
+  },
+  {
+    "word": "tanu",
+    "language": "en"
+  },
+  {
+    "word": "rure",
+    "language": "en"
+  },
+  {
+    "word": "lute",
+    "language": "en"
+  },
+  {
+    "word": "facuba",
+    "language": "en"
+  },
+  {
+    "word": "ridu",
+    "language": "en"
+  },
+  {
+    "word": "toru",
+    "language": "en"
+  },
+  {
+    "word": "nafa",
+    "language": "en"
+  },
+  {
+    "word": "ruco",
+    "language": "en"
+  },
+  {
+    "word": "tonano",
+    "language": "en"
+  },
+  {
+    "word": "ronu",
+    "language": "en"
+  },
+  {
+    "word": "naroda",
+    "language": "en"
+  },
+  {
+    "word": "rofefa",
+    "language": "en"
+  },
+  {
+    "word": "tote",
+    "language": "en"
+  },
+  {
+    "word": "firo",
+    "language": "en"
+  },
+  {
+    "word": "fofa",
+    "language": "en"
+  },
+  {
+    "word": "lela",
+    "language": "en"
+  },
+  {
+    "word": "cocu",
+    "language": "en"
+  },
+  {
+    "word": "lucu",
+    "language": "en"
+  },
+  {
+    "word": "bure",
+    "language": "en"
+  },
+  {
+    "word": "leturu",
+    "language": "en"
+  },
+  {
+    "word": "bodore",
+    "language": "en"
+  },
+  {
+    "word": "nibene",
+    "language": "en"
+  },
+  {
+    "word": "tabali",
+    "language": "en"
+  },
+  {
+    "word": "lure",
+    "language": "en"
+  },
+  {
+    "word": "tedu",
+    "language": "en"
+  },
+  {
+    "word": "rite",
+    "language": "en"
+  },
+  {
+    "word": "lule",
+    "language": "en"
+  },
+  {
+    "word": "daruco",
+    "language": "en"
+  },
+  {
+    "word": "rani",
+    "language": "en"
+  },
+  {
+    "word": "cari",
+    "language": "en"
+  },
+  {
+    "word": "rude",
+    "language": "en"
+  },
+  {
+    "word": "felu",
+    "language": "en"
+  },
+  {
+    "word": "doru",
+    "language": "en"
+  },
+  {
+    "word": "lelu",
+    "language": "en"
+  },
+  {
+    "word": "refe",
+    "language": "en"
+  },
+  {
+    "word": "tabe",
+    "language": "en"
+  },
+  {
+    "word": "lidu",
+    "language": "en"
+  },
+  {
+    "word": "bibe",
+    "language": "en"
+  },
+  {
+    "word": "dibe",
+    "language": "en"
+  },
+  {
+    "word": "faco",
+    "language": "en"
+  },
+  {
+    "word": "cinedo",
+    "language": "en"
+  },
+  {
+    "word": "feloda",
+    "language": "en"
+  },
+  {
+    "word": "dafu",
+    "language": "en"
+  },
+  {
+    "word": "nibe",
+    "language": "en"
+  },
+  {
+    "word": "nelu",
+    "language": "en"
+  },
+  {
+    "word": "dibuni",
+    "language": "en"
+  },
+  {
+    "word": "cefu",
+    "language": "en"
+  },
+  {
+    "word": "nebi",
+    "language": "en"
+  },
+  {
+    "word": "turi",
+    "language": "en"
+  },
+  {
+    "word": "bare",
+    "language": "en"
+  },
+  {
+    "word": "cerilo",
+    "language": "en"
+  },
+  {
+    "word": "curide",
+    "language": "en"
+  },
+  {
+    "word": "nutu",
+    "language": "en"
+  },
+  {
+    "word": "rurini",
+    "language": "en"
+  },
+  {
+    "word": "lafa",
+    "language": "en"
+  },
+  {
+    "word": "rune",
+    "language": "en"
+  },
+  {
+    "word": "lebete",
+    "language": "en"
+  },
+  {
+    "word": "dete",
+    "language": "en"
+  },
+  {
+    "word": "life",
+    "language": "en"
+  },
+  {
+    "word": "fino",
+    "language": "en"
+  },
+  {
+    "word": "naba",
+    "language": "en"
+  },
+  {
+    "word": "tenafa",
+    "language": "en"
+  },
+  {
+    "word": "terobe",
+    "language": "en"
+  },
+  {
+    "word": "fodu",
+    "language": "en"
+  },
+  {
+    "word": "fafuni",
+    "language": "en"
+  },
+  {
+    "word": "tana",
+    "language": "en"
+  },
+  {
+    "word": "rina",
+    "language": "en"
+  },
+  {
+    "word": "liru",
+    "language": "en"
+  },
+  {
+    "word": "fufe",
+    "language": "en"
+  },
+  {
+    "word": "cidi",
+    "language": "en"
+  },
+  {
+    "word": "dido",
+    "language": "en"
+  },
+  {
+    "word": "finito",
+    "language": "en"
+  },
+  {
+    "word": "cedi",
+    "language": "en"
+  },
+  {
+    "word": "dulo",
+    "language": "en"
+  },
+  {
+    "word": "fuba",
+    "language": "en"
+  },
+  {
+    "word": "fibi",
+    "language": "en"
+  },
+  {
+    "word": "nafo",
+    "language": "en"
+  },
+  {
+    "word": "tece",
+    "language": "en"
+  },
+  {
+    "word": "nefo",
+    "language": "en"
+  },
+  {
+    "word": "tarole",
+    "language": "en"
+  },
+  {
+    "word": "bofe",
+    "language": "en"
+  },
+  {
+    "word": "cibura",
+    "language": "en"
+  },
+  {
+    "word": "bunebo",
+    "language": "en"
+  },
+  {
+    "word": "cune",
+    "language": "en"
+  },
+  {
+    "word": "nare",
+    "language": "en"
+  },
+  {
+    "word": "tolu",
+    "language": "en"
+  },
+  {
+    "word": "rofuni",
+    "language": "en"
+  },
+  {
+    "word": "funenu",
+    "language": "en"
+  },
+  {
+    "word": "nuce",
+    "language": "en"
+  },
+  {
+    "word": "dofe",
+    "language": "en"
+  },
+  {
+    "word": "dafa",
+    "language": "en"
+  },
+  {
+    "word": "nabu",
+    "language": "en"
+  },
+  {
+    "word": "notafo",
+    "language": "en"
+  },
+  {
+    "word": "dufo",
+    "language": "en"
+  },
+  {
+    "word": "rubu",
+    "language": "en"
+  },
+  {
+    "word": "feni",
+    "language": "en"
+  },
+  {
+    "word": "rici",
+    "language": "en"
+  },
+  {
+    "word": "cufi",
+    "language": "en"
+  },
+  {
+    "word": "funo",
+    "language": "en"
+  },
+  {
+    "word": "roci",
+    "language": "en"
+  },
+  {
+    "word": "furafi",
+    "language": "en"
+  },
+  {
+    "word": "rocano",
+    "language": "en"
+  },
+  {
+    "word": "rila",
+    "language": "en"
+  },
+  {
+    "word": "beca",
+    "language": "en"
+  },
+  {
+    "word": "neni",
+    "language": "en"
+  },
+  {
+    "word": "fine",
+    "language": "en"
+  },
+  {
+    "word": "deta",
+    "language": "en"
+  },
+  {
+    "word": "fideni",
+    "language": "en"
+  },
+  {
+    "word": "tecata",
+    "language": "en"
+  },
+  {
+    "word": "rele",
+    "language": "en"
+  },
+  {
+    "word": "ceda",
+    "language": "en"
+  },
+  {
+    "word": "ruca",
+    "language": "en"
+  },
+  {
+    "word": "fela",
+    "language": "en"
+  },
+  {
+    "word": "rati",
+    "language": "en"
+  },
+  {
+    "word": "turu",
+    "language": "en"
+  },
+  {
+    "word": "bodito",
+    "language": "en"
+  },
+  {
+    "word": "nute",
+    "language": "en"
+  },
+  {
+    "word": "bodofi",
+    "language": "en"
+  },
+  {
+    "word": "foro",
+    "language": "en"
+  },
+  {
+    "word": "cibeno",
+    "language": "en"
+  },
+  {
+    "word": "duci",
+    "language": "en"
+  },
+  {
+    "word": "cicute",
+    "language": "en"
+  },
+  {
+    "word": "tifi",
+    "language": "en"
+  },
+  {
+    "word": "tatafa",
+    "language": "en"
+  },
+  {
+    "word": "naculu",
+    "language": "en"
+  },
+  {
+    "word": "noti",
+    "language": "en"
+  },
+  {
+    "word": "bufi",
+    "language": "en"
+  },
+  {
+    "word": "letifi",
+    "language": "en"
+  },
+  {
+    "word": "fofu",
+    "language": "en"
+  },
+  {
+    "word": "curotu",
+    "language": "en"
+  },
+  {
+    "word": "lilena",
+    "language": "en"
+  },
+  {
+    "word": "ruladi",
+    "language": "en"
+  },
+  {
+    "word": "rebi",
+    "language": "en"
+  },
+  {
+    "word": "talu",
+    "language": "en"
+  },
+  {
+    "word": "cutebi",
+    "language": "en"
+  },
+  {
+    "word": "tini",
+    "language": "en"
+  },
+  {
+    "word": "cero",
+    "language": "en"
+  },
+  {
+    "word": "cure",
+    "language": "en"
+  },
+  {
+    "word": "buta",
+    "language": "en"
+  },
+  {
+    "word": "caletu",
+    "language": "en"
+  },
+  {
+    "word": "latetu",
+    "language": "en"
+  },
+  {
+    "word": "nubu",
+    "language": "en"
+  },
+  {
+    "word": "rice",
+    "language": "en"
+  },
+  {
+    "word": "roda",
+    "language": "en"
+  },
+  {
+    "word": "bofo",
+    "language": "en"
+  },
+  {
+    "word": "fato",
+    "language": "en"
+  },
+  {
+    "word": "nededa",
+    "language": "en"
+  },
+  {
+    "word": "canu",
+    "language": "en"
+  },
+  {
+    "word": "nufate",
+    "language": "en"
+  },
+  {
+    "word": "duru",
+    "language": "en"
+  },
+  {
+    "word": "rufe",
+    "language": "en"
+  },
+  {
+    "word": "rufo",
+    "language": "en"
+  },
+  {
+    "word": "buro",
+    "language": "en"
+  },
+  {
+    "word": "nifu",
+    "language": "en"
+  },
+  {
+    "word": "ferufu",
+    "language": "en"
+  },
+  {
+    "word": "luta",
+    "language": "en"
+  },
+  {
+    "word": "falu",
+    "language": "en"
+  },
+  {
+    "word": "bera",
+    "language": "en"
+  },
+  {
+    "word": "bane",
+    "language": "en"
+  },
+  {
+    "word": "note",
+    "language": "en"
+  },
+  {
+    "word": "duno",
+    "language": "en"
+  },
+  {
+    "word": "coce",
+    "language": "en"
+  },
+  {
+    "word": "furo",
+    "language": "en"
+  },
+  {
+    "word": "nilo",
+    "language": "en"
+  },
+  {
+    "word": "rede",
+    "language": "en"
+  },
+  {
+    "word": "cotu",
+    "language": "en"
+  },
+  {
+    "word": "toti",
+    "language": "en"
+  },
+  {
+    "word": "dafe",
+    "language": "en"
+  },
+  {
+    "word": "foleci",
+    "language": "en"
+  },
+  {
+    "word": "bucudu",
+    "language": "en"
+  },
+  {
+    "word": "naloca",
+    "language": "en"
+  },
+  {
+    "word": "bafetu",
+    "language": "en"
+  },
+  {
+    "word": "nilu",
+    "language": "en"
+  },
+  {
+    "word": "cedu",
+    "language": "en"
+  },
+  {
+    "word": "benuna",
+    "language": "en"
+  },
+  {
+    "word": "nudu",
+    "language": "en"
+  },
+  {
+    "word": "rufu",
+    "language": "en"
+  },
+  {
+    "word": "cicobi",
+    "language": "en"
+  },
+  {
+    "word": "fute",
+    "language": "en"
+  },
+  {
+    "word": "cachorro",
+    "language": "pt"
+  },
+  {
+    "word": "janela",
+    "language": "pt"
+  },
+  {
+    "word": "amizade",
+    "language": "pt"
+  },
+  {
+    "word": "árvore",
+    "language": "pt"
+  },
+  {
+    "word": "rio",
+    "language": "pt"
+  },
+  {
+    "word": "montanha",
+    "language": "pt"
+  },
+  {
+    "word": "oceano",
+    "language": "pt"
+  },
+  {
+    "word": "céu",
+    "language": "pt"
+  },
+  {
+    "word": "pão",
+    "language": "pt"
+  },
+  {
+    "word": "escola",
+    "language": "pt"
+  },
+  {
+    "word": "cidade",
+    "language": "pt"
+  },
+  {
+    "word": "vila",
+    "language": "pt"
+  },
+  {
+    "word": "estrada",
+    "language": "pt"
+  },
+  {
+    "word": "carro",
+    "language": "pt"
+  },
+  {
+    "word": "trem",
+    "language": "pt"
+  },
+  {
+    "word": "avião",
+    "language": "pt"
+  },
+  {
+    "word": "computador",
+    "language": "pt"
+  },
+  {
+    "word": "telefone",
+    "language": "pt"
+  },
+  {
+    "word": "música",
+    "language": "pt"
+  },
+  {
+    "word": "filme",
+    "language": "pt"
+  },
+  {
+    "word": "amigo",
+    "language": "pt"
+  },
+  {
+    "word": "família",
+    "language": "pt"
+  },
+  {
+    "word": "jardim",
+    "language": "pt"
+  },
+  {
+    "word": "flor",
+    "language": "pt"
+  },
+  {
+    "word": "sol",
+    "language": "pt"
+  },
+  {
+    "word": "lua",
+    "language": "pt"
+  },
+  {
+    "word": "estrela",
+    "language": "pt"
+  },
+  {
+    "word": "nuvem",
+    "language": "pt"
+  },
+  {
+    "word": "chuva",
+    "language": "pt"
+  },
+  {
+    "word": "neve",
+    "language": "pt"
+  },
+  {
+    "word": "vento",
+    "language": "pt"
+  },
+  {
+    "word": "fogo",
+    "language": "pt"
+  },
+  {
+    "word": "terra",
+    "language": "pt"
+  },
+  {
+    "word": "água",
+    "language": "pt"
+  },
+  {
+    "word": "tempo",
+    "language": "pt"
+  },
+  {
+    "word": "dia",
+    "language": "pt"
+  },
+  {
+    "word": "noite",
+    "language": "pt"
+  },
+  {
+    "word": "sonho",
+    "language": "pt"
+  },
+  {
+    "word": "trabalho",
+    "language": "pt"
+  },
+  {
+    "word": "lazer",
+    "language": "pt"
+  },
+  {
+    "word": "teclado",
+    "language": "pt"
+  },
+  {
+    "word": "notebook",
+    "language": "pt"
+  },
+  {
+    "word": "garrafa",
+    "language": "pt"
+  },
+  {
+    "word": "café",
+    "language": "pt"
+  },
+  {
+    "word": "chá",
+    "language": "pt"
+  },
+  {
+    "word": "açúcar",
+    "language": "pt"
+  },
+  {
+    "word": "sal",
+    "language": "pt"
+  },
+  {
+    "word": "pimenta",
+    "language": "pt"
+  },
+  {
+    "word": "queijo",
+    "language": "pt"
+  },
+  {
+    "word": "manteiga",
+    "language": "pt"
+  },
+  {
+    "word": "leite",
+    "language": "pt"
+  },
+  {
+    "word": "ovo",
+    "language": "pt"
+  },
+  {
+    "word": "frango",
+    "language": "pt"
+  },
+  {
+    "word": "carne",
+    "language": "pt"
+  },
+  {
+    "word": "peixe",
+    "language": "pt"
+  },
+  {
+    "word": "bicicleta",
+    "language": "pt"
+  },
+  {
+    "word": "floresta",
+    "language": "pt"
+  },
+  {
+    "word": "deserto",
+    "language": "pt"
+  },
+  {
+    "word": "ilha",
+    "language": "pt"
+  },
+  {
+    "word": "ponte",
+    "language": "pt"
+  },
+  {
+    "word": "rua",
+    "language": "pt"
+  },
+  {
+    "word": "mercado",
+    "language": "pt"
+  },
+  {
+    "word": "praça",
+    "language": "pt"
+  },
+  {
+    "word": "biblioteca",
+    "language": "pt"
+  },
+  {
+    "word": "museu",
+    "language": "pt"
+  },
+  {
+    "word": "estação",
+    "language": "pt"
+  },
+  {
+    "word": "aeroporto",
+    "language": "pt"
+  },
+  {
+    "word": "porto",
+    "language": "pt"
+  },
+  {
+    "word": "parque",
+    "language": "pt"
+  },
+  {
+    "word": "castelo",
+    "language": "pt"
+  },
+  {
+    "word": "torre",
+    "language": "pt"
+  },
+  {
+    "word": "igreja",
+    "language": "pt"
+  },
+  {
+    "word": "templo",
+    "language": "pt"
+  },
+  {
+    "word": "praia",
+    "language": "pt"
+  },
+  {
+    "word": "costa",
+    "language": "pt"
+  },
+  {
+    "word": "vale",
+    "language": "pt"
+  },
+  {
+    "word": "colina",
+    "language": "pt"
+  },
+  {
+    "word": "pedra",
+    "language": "pt"
+  },
+  {
+    "word": "madeira",
+    "language": "pt"
+  },
+  {
+    "word": "vidro",
+    "language": "pt"
+  },
+  {
+    "word": "papel",
+    "language": "pt"
+  },
+  {
+    "word": "carta",
+    "language": "pt"
+  },
+  {
+    "word": "página",
+    "language": "pt"
+  },
+  {
+    "word": "capítulo",
+    "language": "pt"
+  },
+  {
+    "word": "história",
+    "language": "pt"
+  },
+  {
+    "word": "poema",
+    "language": "pt"
+  },
+  {
+    "word": "canção",
+    "language": "pt"
+  },
+  {
+    "word": "voz",
+    "language": "pt"
+  },
+  {
+    "word": "idioma",
+    "language": "pt"
+  },
+  {
+    "word": "palavra",
+    "language": "pt"
+  },
+  {
+    "word": "frase",
+    "language": "pt"
+  },
+  {
+    "word": "orador",
+    "language": "pt"
+  },
+  {
+    "word": "escritor",
+    "language": "pt"
+  },
+  {
+    "word": "leitor",
+    "language": "pt"
+  },
+  {
+    "word": "professor",
+    "language": "pt"
+  },
+  {
+    "word": "aluno",
+    "language": "pt"
+  },
+  {
+    "word": "médico",
+    "language": "pt"
+  },
+  {
+    "word": "enfermeiro",
+    "language": "pt"
+  },
+  {
+    "word": "engenheiro",
+    "language": "pt"
+  },
+  {
+    "word": "desenvolvedor",
+    "language": "pt"
+  },
+  {
+    "word": "artista",
+    "language": "pt"
+  },
+  {
+    "word": "pintor",
+    "language": "pt"
+  },
+  {
+    "word": "motorista",
+    "language": "pt"
+  },
+  {
+    "word": "piloto",
+    "language": "pt"
+  },
+  {
+    "word": "marinheiro",
+    "language": "pt"
+  },
+  {
+    "word": "fazendeiro",
+    "language": "pt"
+  },
+  {
+    "word": "padeiro",
+    "language": "pt"
+  },
+  {
+    "word": "açougueiro",
+    "language": "pt"
+  },
+  {
+    "word": "chefe",
+    "language": "pt"
+  },
+  {
+    "word": "garçom",
+    "language": "pt"
+  },
+  {
+    "word": "ator",
+    "language": "pt"
+  },
+  {
+    "word": "cantor",
+    "language": "pt"
+  },
+  {
+    "word": "dançarino",
+    "language": "pt"
+  },
+  {
+    "word": "atleta",
+    "language": "pt"
+  },
+  {
+    "word": "bola",
+    "language": "pt"
+  },
+  {
+    "word": "jogo",
+    "language": "pt"
+  },
+  {
+    "word": "partida",
+    "language": "pt"
+  },
+  {
+    "word": "placar",
+    "language": "pt"
+  },
+  {
+    "word": "gol",
+    "language": "pt"
+  },
+  {
+    "word": "campo",
+    "language": "pt"
+  },
+  {
+    "word": "quadra",
+    "language": "pt"
+  },
+  {
+    "word": "ringue",
+    "language": "pt"
+  },
+  {
+    "word": "pista",
+    "language": "pt"
+  },
+  {
+    "word": "academia",
+    "language": "pt"
+  },
+  {
+    "word": "estádio",
+    "language": "pt"
+  },
+  {
+    "word": "ingresso",
+    "language": "pt"
+  },
+  {
+    "word": "banco",
+    "language": "pt"
+  },
+  {
+    "word": "árbitro",
+    "language": "pt"
+  },
+  {
+    "word": "técnico",
+    "language": "pt"
+  },
+  {
+    "word": "treino",
+    "language": "pt"
+  },
+  {
+    "word": "vitória",
+    "language": "pt"
+  },
+  {
+    "word": "derrota",
+    "language": "pt"
+  },
+  {
+    "word": "troféu",
+    "language": "pt"
+  },
+  {
+    "word": "tela",
+    "language": "pt"
+  },
+  {
+    "word": "impressora",
+    "language": "pt"
+  },
+  {
+    "word": "cabo",
+    "language": "pt"
+  },
+  {
+    "word": "carregador",
+    "language": "pt"
+  },
+  {
+    "word": "bateria",
+    "language": "pt"
+  },
+  {
+    "word": "roteador",
+    "language": "pt"
+  },
+  {
+    "word": "servidor",
+    "language": "pt"
+  },
+  {
+    "word": "câmera",
+    "language": "pt"
+  },
+  {
+    "word": "lente",
+    "language": "pt"
+  },
+  {
+    "word": "tripé",
+    "language": "pt"
+  },
+  {
+    "word": "filtro",
+    "language": "pt"
+  },
+  {
+    "word": "estúdio",
+    "language": "pt"
+  },
+  {
+    "word": "galeria",
+    "language": "pt"
+  },
+  {
+    "word": "revista",
+    "language": "pt"
+  },
+  {
+    "word": "jornal",
+    "language": "pt"
+  },
+  {
+    "word": "artigo",
+    "language": "pt"
+  },
+  {
+    "word": "fotografia",
+    "language": "pt"
+  },
+  {
+    "word": "teatro",
+    "language": "pt"
+  },
+  {
+    "word": "cefa",
+    "language": "pt"
+  },
+  {
+    "word": "luru",
+    "language": "pt"
+  },
+  {
+    "word": "guere",
+    "language": "pt"
+  },
+  {
+    "word": "rece",
+    "language": "pt"
+  },
+  {
+    "word": "trarefi",
+    "language": "pt"
+  },
+  {
+    "word": "lodo",
+    "language": "pt"
+  },
+  {
+    "word": "rofalo",
+    "language": "pt"
+  },
+  {
+    "word": "logue",
+    "language": "pt"
+  },
+  {
+    "word": "bora",
+    "language": "pt"
+  },
+  {
+    "word": "dici",
+    "language": "pt"
+  },
+  {
+    "word": "cadopra",
+    "language": "pt"
+  },
+  {
+    "word": "bole",
+    "language": "pt"
+  },
+  {
+    "word": "conhã",
+    "language": "pt"
+  },
+  {
+    "word": "bulho",
+    "language": "pt"
+  },
+  {
+    "word": "nhodo",
+    "language": "pt"
+  },
+  {
+    "word": "lecu",
+    "language": "pt"
+  },
+  {
+    "word": "ficu",
+    "language": "pt"
+  },
+  {
+    "word": "guefe",
+    "language": "pt"
+  },
+  {
+    "word": "cibe",
+    "language": "pt"
+  },
+  {
+    "word": "bali",
+    "language": "pt"
+  },
+  {
+    "word": "nhola",
+    "language": "pt"
+  },
+  {
+    "word": "defe",
+    "language": "pt"
+  },
+  {
+    "word": "core",
+    "language": "pt"
+  },
+  {
+    "word": "buça",
+    "language": "pt"
+  },
+  {
+    "word": "loquinho",
+    "language": "pt"
+  },
+  {
+    "word": "roqui",
+    "language": "pt"
+  },
+  {
+    "word": "trabi",
+    "language": "pt"
+  },
+  {
+    "word": "rube",
+    "language": "pt"
+  },
+  {
+    "word": "çara",
+    "language": "pt"
+  },
+  {
+    "word": "cequero",
+    "language": "pt"
+  },
+  {
+    "word": "cala",
+    "language": "pt"
+  },
+  {
+    "word": "buco",
+    "language": "pt"
+  },
+  {
+    "word": "tranho",
+    "language": "pt"
+  },
+  {
+    "word": "lupra",
+    "language": "pt"
+  },
+  {
+    "word": "ruqui",
+    "language": "pt"
+  },
+  {
+    "word": "cecilho",
+    "language": "pt"
+  },
+  {
+    "word": "riro",
+    "language": "pt"
+  },
+  {
+    "word": "rarece",
+    "language": "pt"
+  },
+  {
+    "word": "locu",
+    "language": "pt"
+  },
+  {
+    "word": "bucaca",
+    "language": "pt"
+  },
+  {
+    "word": "colho",
+    "language": "pt"
+  },
+  {
+    "word": "nholho",
+    "language": "pt"
+  },
+  {
+    "word": "cire",
+    "language": "pt"
+  },
+  {
+    "word": "ribo",
+    "language": "pt"
+  },
+  {
+    "word": "prafu",
+    "language": "pt"
+  },
+  {
+    "word": "cenhã",
+    "language": "pt"
+  },
+  {
+    "word": "cuça",
+    "language": "pt"
+  },
+  {
+    "word": "cifi",
+    "language": "pt"
+  },
+  {
+    "word": "rilho",
+    "language": "pt"
+  },
+  {
+    "word": "prafi",
+    "language": "pt"
+  },
+  {
+    "word": "defi",
+    "language": "pt"
+  },
+  {
+    "word": "leli",
+    "language": "pt"
+  },
+  {
+    "word": "decu",
+    "language": "pt"
+  },
+  {
+    "word": "bucube",
+    "language": "pt"
+  },
+  {
+    "word": "guado",
+    "language": "pt"
+  },
+  {
+    "word": "rerule",
+    "language": "pt"
+  },
+  {
+    "word": "lofu",
+    "language": "pt"
+  },
+  {
+    "word": "nhãpra",
+    "language": "pt"
+  },
+  {
+    "word": "bocu",
+    "language": "pt"
+  },
+  {
+    "word": "trabo",
+    "language": "pt"
+  },
+  {
+    "word": "quepraro",
+    "language": "pt"
+  },
+  {
+    "word": "fidoqui",
+    "language": "pt"
+  },
+  {
+    "word": "liri",
+    "language": "pt"
+  },
+  {
+    "word": "fonho",
+    "language": "pt"
+  },
+  {
+    "word": "guafubi",
+    "language": "pt"
+  },
+  {
+    "word": "rapra",
+    "language": "pt"
+  },
+  {
+    "word": "bado",
+    "language": "pt"
+  },
+  {
+    "word": "doco",
+    "language": "pt"
+  },
+  {
+    "word": "fola",
+    "language": "pt"
+  },
+  {
+    "word": "baque",
+    "language": "pt"
+  },
+  {
+    "word": "decolu",
+    "language": "pt"
+  },
+  {
+    "word": "quilho",
+    "language": "pt"
+  },
+  {
+    "word": "bura",
+    "language": "pt"
+  },
+  {
+    "word": "ribe",
+    "language": "pt"
+  },
+  {
+    "word": "bulanhã",
+    "language": "pt"
+  },
+  {
+    "word": "nhãrare",
+    "language": "pt"
+  },
+  {
+    "word": "cira",
+    "language": "pt"
+  },
+  {
+    "word": "lada",
+    "language": "pt"
+  },
+  {
+    "word": "locari",
+    "language": "pt"
+  },
+  {
+    "word": "fari",
+    "language": "pt"
+  },
+  {
+    "word": "guacara",
+    "language": "pt"
+  },
+  {
+    "word": "ledu",
+    "language": "pt"
+  },
+  {
+    "word": "dabu",
+    "language": "pt"
+  },
+  {
+    "word": "guaqui",
+    "language": "pt"
+  },
+  {
+    "word": "lili",
+    "language": "pt"
+  },
+  {
+    "word": "face",
+    "language": "pt"
+  },
+  {
+    "word": "fedi",
+    "language": "pt"
+  },
+  {
+    "word": "pracu",
+    "language": "pt"
+  },
+  {
+    "word": "deque",
+    "language": "pt"
+  },
+  {
+    "word": "nhãnhoro",
+    "language": "pt"
+  },
+  {
+    "word": "lacu",
+    "language": "pt"
+  },
+  {
+    "word": "buçaro",
+    "language": "pt"
+  },
+  {
+    "word": "finho",
+    "language": "pt"
+  },
+  {
+    "word": "liqui",
+    "language": "pt"
+  },
+  {
+    "word": "furu",
+    "language": "pt"
+  },
+  {
+    "word": "bibolo",
+    "language": "pt"
+  },
+  {
+    "word": "buca",
+    "language": "pt"
+  },
+  {
+    "word": "runholho",
+    "language": "pt"
+  },
+  {
+    "word": "ronhã",
+    "language": "pt"
+  },
+  {
+    "word": "lapra",
+    "language": "pt"
+  },
+  {
+    "word": "quicubo",
+    "language": "pt"
+  },
+  {
+    "word": "celeca",
+    "language": "pt"
+  },
+  {
+    "word": "bifa",
+    "language": "pt"
+  },
+  {
+    "word": "roguagua",
+    "language": "pt"
+  },
+  {
+    "word": "lolo",
+    "language": "pt"
+  },
+  {
+    "word": "prabo",
+    "language": "pt"
+  },
+  {
+    "word": "bule",
+    "language": "pt"
+  },
+  {
+    "word": "lholu",
+    "language": "pt"
+  },
+  {
+    "word": "fepra",
+    "language": "pt"
+  },
+  {
+    "word": "leca",
+    "language": "pt"
+  },
+  {
+    "word": "lifu",
+    "language": "pt"
+  },
+  {
+    "word": "copraca",
+    "language": "pt"
+  },
+  {
+    "word": "cogua",
+    "language": "pt"
+  },
+  {
+    "word": "riqui",
+    "language": "pt"
+  },
+  {
+    "word": "belo",
+    "language": "pt"
+  },
+  {
+    "word": "dedo",
+    "language": "pt"
+  },
+  {
+    "word": "quedi",
+    "language": "pt"
+  },
+  {
+    "word": "foce",
+    "language": "pt"
+  },
+  {
+    "word": "letra",
+    "language": "pt"
+  },
+  {
+    "word": "pralu",
+    "language": "pt"
+  },
+  {
+    "word": "dade",
+    "language": "pt"
+  },
+  {
+    "word": "robi",
+    "language": "pt"
+  },
+  {
+    "word": "lofaro",
+    "language": "pt"
+  },
+  {
+    "word": "rodu",
+    "language": "pt"
+  },
+  {
+    "word": "fuça",
+    "language": "pt"
+  },
+  {
+    "word": "lonhã",
+    "language": "pt"
+  },
+  {
+    "word": "rufolu",
+    "language": "pt"
+  },
+  {
+    "word": "dadipra",
+    "language": "pt"
+  },
+  {
+    "word": "febo",
+    "language": "pt"
+  },
+  {
+    "word": "lolhoce",
+    "language": "pt"
+  },
+  {
+    "word": "rica",
+    "language": "pt"
+  },
+  {
+    "word": "roli",
+    "language": "pt"
+  },
+  {
+    "word": "rebo",
+    "language": "pt"
+  },
+  {
+    "word": "quilofa",
+    "language": "pt"
+  },
+  {
+    "word": "calodu",
+    "language": "pt"
+  },
+  {
+    "word": "lace",
+    "language": "pt"
+  },
+  {
+    "word": "cuco",
+    "language": "pt"
+  },
+  {
+    "word": "foça",
+    "language": "pt"
+  },
+  {
+    "word": "çaro",
+    "language": "pt"
+  },
+  {
+    "word": "cabe",
+    "language": "pt"
+  },
+  {
+    "word": "docu",
+    "language": "pt"
+  },
+  {
+    "word": "cifofa",
+    "language": "pt"
+  },
+  {
+    "word": "cibo",
+    "language": "pt"
+  },
+  {
+    "word": "retra",
+    "language": "pt"
+  },
+  {
+    "word": "bucique",
+    "language": "pt"
+  },
+  {
+    "word": "quinhã",
+    "language": "pt"
+  },
+  {
+    "word": "cufo",
+    "language": "pt"
+  },
+  {
+    "word": "batrali",
+    "language": "pt"
+  },
+  {
+    "word": "nhãre",
+    "language": "pt"
+  },
+  {
+    "word": "cagua",
+    "language": "pt"
+  },
+  {
+    "word": "bugua",
+    "language": "pt"
+  },
+  {
+    "word": "luça",
+    "language": "pt"
+  },
+  {
+    "word": "lulo",
+    "language": "pt"
+  },
+  {
+    "word": "beli",
+    "language": "pt"
+  },
+  {
+    "word": "lifa",
+    "language": "pt"
+  },
+  {
+    "word": "nhole",
+    "language": "pt"
+  },
+  {
+    "word": "bili",
+    "language": "pt"
+  },
+  {
+    "word": "deru",
+    "language": "pt"
+  },
+  {
+    "word": "decobu",
+    "language": "pt"
+  },
+  {
+    "word": "bifodi",
+    "language": "pt"
+  },
+  {
+    "word": "dibi",
+    "language": "pt"
+  },
+  {
+    "word": "fuqui",
+    "language": "pt"
+  },
+  {
+    "word": "gueçafe",
+    "language": "pt"
+  },
+  {
+    "word": "difo",
+    "language": "pt"
+  },
+  {
+    "word": "cilo",
+    "language": "pt"
+  },
+  {
+    "word": "rarolu",
+    "language": "pt"
+  },
+  {
+    "word": "loguafi",
+    "language": "pt"
+  },
+  {
+    "word": "pradegue",
+    "language": "pt"
+  },
+  {
+    "word": "lafo",
+    "language": "pt"
+  },
+  {
+    "word": "ropra",
+    "language": "pt"
+  },
+  {
+    "word": "daroli",
+    "language": "pt"
+  },
+  {
+    "word": "bilitra",
+    "language": "pt"
+  },
+  {
+    "word": "fibobu",
+    "language": "pt"
+  },
+  {
+    "word": "loquida",
+    "language": "pt"
+  },
+  {
+    "word": "cupra",
+    "language": "pt"
+  },
+  {
+    "word": "bicobu",
+    "language": "pt"
+  },
+  {
+    "word": "nhãbipra",
+    "language": "pt"
+  },
+  {
+    "word": "rolo",
+    "language": "pt"
+  },
+  {
+    "word": "robu",
+    "language": "pt"
+  },
+  {
+    "word": "gualo",
+    "language": "pt"
+  },
+  {
+    "word": "lafifa",
+    "language": "pt"
+  },
+  {
+    "word": "bede",
+    "language": "pt"
+  },
+  {
+    "word": "gualulho",
+    "language": "pt"
+  },
+  {
+    "word": "fefe",
+    "language": "pt"
+  },
+  {
+    "word": "dotrafo",
+    "language": "pt"
+  },
+  {
+    "word": "dicico",
+    "language": "pt"
+  },
+  {
+    "word": "rode",
+    "language": "pt"
+  },
+  {
+    "word": "calali",
+    "language": "pt"
+  },
+  {
+    "word": "lhogue",
+    "language": "pt"
+  },
+  {
+    "word": "fuda",
+    "language": "pt"
+  },
+  {
+    "word": "loqui",
+    "language": "pt"
+  },
+  {
+    "word": "faque",
+    "language": "pt"
+  },
+  {
+    "word": "lolho",
+    "language": "pt"
+  },
+  {
+    "word": "rulho",
+    "language": "pt"
+  },
+  {
+    "word": "traca",
+    "language": "pt"
+  },
+  {
+    "word": "fura",
+    "language": "pt"
+  },
+  {
+    "word": "guarere",
+    "language": "pt"
+  },
+  {
+    "word": "cola",
+    "language": "pt"
+  },
+  {
+    "word": "roru",
+    "language": "pt"
+  },
+  {
+    "word": "cori",
+    "language": "pt"
+  },
+  {
+    "word": "cigua",
+    "language": "pt"
+  },
+  {
+    "word": "ladu",
+    "language": "pt"
+  },
+  {
+    "word": "guafo",
+    "language": "pt"
+  },
+  {
+    "word": "cofu",
+    "language": "pt"
+  },
+  {
+    "word": "quida",
+    "language": "pt"
+  },
+  {
+    "word": "datra",
+    "language": "pt"
+  },
+  {
+    "word": "nhãbi",
+    "language": "pt"
+  },
+  {
+    "word": "cabi",
+    "language": "pt"
+  },
+  {
+    "word": "donhã",
+    "language": "pt"
+  },
+  {
+    "word": "trabeque",
+    "language": "pt"
+  },
+  {
+    "word": "rafu",
+    "language": "pt"
+  },
+  {
+    "word": "buboda",
+    "language": "pt"
+  },
+  {
+    "word": "reçaru",
+    "language": "pt"
+  },
+  {
+    "word": "lepra",
+    "language": "pt"
+  },
+  {
+    "word": "lala",
+    "language": "pt"
+  },
+  {
+    "word": "raco",
+    "language": "pt"
+  },
+  {
+    "word": "cifiro",
+    "language": "pt"
+  },
+  {
+    "word": "cuce",
+    "language": "pt"
+  },
+  {
+    "word": "folu",
+    "language": "pt"
+  },
+  {
+    "word": "fadala",
+    "language": "pt"
+  },
+  {
+    "word": "dida",
+    "language": "pt"
+  },
+  {
+    "word": "quiruque",
+    "language": "pt"
+  },
+  {
+    "word": "quebe",
+    "language": "pt"
+  },
+  {
+    "word": "raqui",
+    "language": "pt"
+  },
+  {
+    "word": "fadonho",
+    "language": "pt"
+  },
+  {
+    "word": "bobo",
+    "language": "pt"
+  },
+  {
+    "word": "quepra",
+    "language": "pt"
+  },
+  {
+    "word": "fogueba",
+    "language": "pt"
+  },
+  {
+    "word": "lora",
+    "language": "pt"
+  },
+  {
+    "word": "bira",
+    "language": "pt"
+  },
+  {
+    "word": "nhãlho",
+    "language": "pt"
+  },
+  {
+    "word": "bulu",
+    "language": "pt"
+  },
+  {
+    "word": "lhofitra",
+    "language": "pt"
+  },
+  {
+    "word": "lolelho",
+    "language": "pt"
+  },
+  {
+    "word": "cudi",
+    "language": "pt"
+  },
+  {
+    "word": "quibibi",
+    "language": "pt"
+  },
+  {
+    "word": "cole",
+    "language": "pt"
+  },
+  {
+    "word": "guarucu",
+    "language": "pt"
+  },
+  {
+    "word": "latra",
+    "language": "pt"
+  },
+  {
+    "word": "dara",
+    "language": "pt"
+  },
+  {
+    "word": "nhãfuça",
+    "language": "pt"
+  },
+  {
+    "word": "lole",
+    "language": "pt"
+  },
+  {
+    "word": "renho",
+    "language": "pt"
+  },
+  {
+    "word": "bepra",
+    "language": "pt"
+  },
+  {
+    "word": "fenhonhã",
+    "language": "pt"
+  },
+  {
+    "word": "bonho",
+    "language": "pt"
+  },
+  {
+    "word": "daguatra",
+    "language": "pt"
+  },
+  {
+    "word": "cufabi",
+    "language": "pt"
+  },
+  {
+    "word": "larecu",
+    "language": "pt"
+  },
+  {
+    "word": "dorequi",
+    "language": "pt"
+  },
+  {
+    "word": "bocogua",
+    "language": "pt"
+  },
+  {
+    "word": "lhola",
+    "language": "pt"
+  },
+  {
+    "word": "gualula",
+    "language": "pt"
+  },
+  {
+    "word": "rugue",
+    "language": "pt"
+  },
+  {
+    "word": "gueli",
+    "language": "pt"
+  },
+  {
+    "word": "traça",
+    "language": "pt"
+  },
+  {
+    "word": "fafi",
+    "language": "pt"
+  },
+  {
+    "word": "dufu",
+    "language": "pt"
+  },
+  {
+    "word": "doque",
+    "language": "pt"
+  },
+  {
+    "word": "çali",
+    "language": "pt"
+  },
+  {
+    "word": "foci",
+    "language": "pt"
+  },
+  {
+    "word": "ralicu",
+    "language": "pt"
+  },
+  {
+    "word": "bifo",
+    "language": "pt"
+  },
+  {
+    "word": "liro",
+    "language": "pt"
+  },
+  {
+    "word": "çado",
+    "language": "pt"
+  },
+  {
+    "word": "guefi",
+    "language": "pt"
+  },
+  {
+    "word": "dubo",
+    "language": "pt"
+  },
+  {
+    "word": "cecoba",
+    "language": "pt"
+  },
+  {
+    "word": "reça",
+    "language": "pt"
+  },
+  {
+    "word": "difola",
+    "language": "pt"
+  },
+  {
+    "word": "guebi",
+    "language": "pt"
+  },
+  {
+    "word": "raque",
+    "language": "pt"
+  },
+  {
+    "word": "fobi",
+    "language": "pt"
+  },
+  {
+    "word": "funhã",
+    "language": "pt"
+  },
+  {
+    "word": "lefo",
+    "language": "pt"
+  },
+  {
+    "word": "gueguaque",
+    "language": "pt"
+  },
+  {
+    "word": "quiru",
+    "language": "pt"
+  },
+  {
+    "word": "daru",
+    "language": "pt"
+  },
+  {
+    "word": "deba",
+    "language": "pt"
+  },
+  {
+    "word": "fonhã",
+    "language": "pt"
+  },
+  {
+    "word": "detra",
+    "language": "pt"
+  },
+  {
+    "word": "riquila",
+    "language": "pt"
+  },
+  {
+    "word": "race",
+    "language": "pt"
+  },
+  {
+    "word": "coça",
+    "language": "pt"
+  },
+  {
+    "word": "faba",
+    "language": "pt"
+  },
+  {
+    "word": "lufa",
+    "language": "pt"
+  },
+  {
+    "word": "filefu",
+    "language": "pt"
+  },
+  {
+    "word": "felo",
+    "language": "pt"
+  },
+  {
+    "word": "boci",
+    "language": "pt"
+  },
+  {
+    "word": "fudara",
+    "language": "pt"
+  },
+  {
+    "word": "cifo",
+    "language": "pt"
+  },
+  {
+    "word": "tradu",
+    "language": "pt"
+  },
+  {
+    "word": "rupra",
+    "language": "pt"
+  },
+  {
+    "word": "relho",
+    "language": "pt"
+  },
+  {
+    "word": "guedofa",
+    "language": "pt"
+  },
+  {
+    "word": "guaro",
+    "language": "pt"
+  },
+  {
+    "word": "bunhã",
+    "language": "pt"
+  },
+  {
+    "word": "bolho",
+    "language": "pt"
+  },
+  {
+    "word": "nhãgue",
+    "language": "pt"
+  },
+  {
+    "word": "dala",
+    "language": "pt"
+  },
+  {
+    "word": "cidonho",
+    "language": "pt"
+  },
+  {
+    "word": "caquiro",
+    "language": "pt"
+  },
+  {
+    "word": "runhãbo",
+    "language": "pt"
+  },
+  {
+    "word": "fubera",
+    "language": "pt"
+  },
+  {
+    "word": "biri",
+    "language": "pt"
+  },
+  {
+    "word": "bugue",
+    "language": "pt"
+  },
+  {
+    "word": "fore",
+    "language": "pt"
+  },
+  {
+    "word": "luro",
+    "language": "pt"
+  },
+  {
+    "word": "lucague",
+    "language": "pt"
+  },
+  {
+    "word": "lici",
+    "language": "pt"
+  },
+  {
+    "word": "guera",
+    "language": "pt"
+  },
+  {
+    "word": "duba",
+    "language": "pt"
+  },
+  {
+    "word": "gueludu",
+    "language": "pt"
+  },
+  {
+    "word": "ruli",
+    "language": "pt"
+  },
+  {
+    "word": "fidi",
+    "language": "pt"
+  },
+  {
+    "word": "bire",
+    "language": "pt"
+  },
+  {
+    "word": "fado",
+    "language": "pt"
+  },
+  {
+    "word": "cepra",
+    "language": "pt"
+  },
+  {
+    "word": "fabi",
+    "language": "pt"
+  },
+  {
+    "word": "rodugue",
+    "language": "pt"
+  },
+  {
+    "word": "boco",
+    "language": "pt"
+  },
+  {
+    "word": "dunhã",
+    "language": "pt"
+  },
+  {
+    "word": "fafu",
+    "language": "pt"
+  },
+  {
+    "word": "guadu",
+    "language": "pt"
+  },
+  {
+    "word": "fufibo",
+    "language": "pt"
+  },
+  {
+    "word": "bolilu",
+    "language": "pt"
+  },
+  {
+    "word": "rere",
+    "language": "pt"
+  },
+  {
+    "word": "fulu",
+    "language": "pt"
+  },
+  {
+    "word": "gueça",
+    "language": "pt"
+  },
+  {
+    "word": "rubo",
+    "language": "pt"
+  },
+  {
+    "word": "relhogua",
+    "language": "pt"
+  },
+  {
+    "word": "dole",
+    "language": "pt"
+  },
+  {
+    "word": "guedi",
+    "language": "pt"
+  },
+  {
+    "word": "filu",
+    "language": "pt"
+  },
+  {
+    "word": "budi",
+    "language": "pt"
+  },
+  {
+    "word": "faprado",
+    "language": "pt"
+  },
+  {
+    "word": "falhola",
+    "language": "pt"
+  },
+  {
+    "word": "quique",
+    "language": "pt"
+  },
+  {
+    "word": "ceçala",
+    "language": "pt"
+  },
+  {
+    "word": "lola",
+    "language": "pt"
+  },
+  {
+    "word": "binhãdu",
+    "language": "pt"
+  },
+  {
+    "word": "befe",
+    "language": "pt"
+  },
+  {
+    "word": "focudi",
+    "language": "pt"
+  },
+  {
+    "word": "dulu",
+    "language": "pt"
+  },
+  {
+    "word": "quelho",
+    "language": "pt"
+  },
+  {
+    "word": "feque",
+    "language": "pt"
+  },
+  {
+    "word": "rudali",
+    "language": "pt"
+  },
+  {
+    "word": "cogue",
+    "language": "pt"
+  },
+  {
+    "word": "deguebo",
+    "language": "pt"
+  },
+  {
+    "word": "perro",
+    "language": "es"
+  },
+  {
+    "word": "ventana",
+    "language": "es"
+  },
+  {
+    "word": "amistad",
+    "language": "es"
+  },
+  {
+    "word": "árbol",
+    "language": "es"
+  },
+  {
+    "word": "río",
+    "language": "es"
+  },
+  {
+    "word": "montaña",
+    "language": "es"
+  },
+  {
+    "word": "océano",
+    "language": "es"
+  },
+  {
+    "word": "cielo",
+    "language": "es"
+  },
+  {
+    "word": "pan",
+    "language": "es"
+  },
+  {
+    "word": "escuela",
+    "language": "es"
+  },
+  {
+    "word": "ciudad",
+    "language": "es"
+  },
+  {
+    "word": "pueblo",
+    "language": "es"
+  },
+  {
+    "word": "carretera",
+    "language": "es"
+  },
+  {
+    "word": "coche",
+    "language": "es"
+  },
+  {
+    "word": "tren",
+    "language": "es"
+  },
+  {
+    "word": "avión",
+    "language": "es"
+  },
+  {
+    "word": "computadora",
+    "language": "es"
+  },
+  {
+    "word": "teléfono",
+    "language": "es"
+  },
+  {
+    "word": "película",
+    "language": "es"
+  },
+  {
+    "word": "familia",
+    "language": "es"
+  },
+  {
+    "word": "jardín",
+    "language": "es"
+  },
+  {
+    "word": "luna",
+    "language": "es"
+  },
+  {
+    "word": "estrella",
+    "language": "es"
+  },
+  {
+    "word": "nube",
+    "language": "es"
+  },
+  {
+    "word": "lluvia",
+    "language": "es"
+  },
+  {
+    "word": "nieve",
+    "language": "es"
+  },
+  {
+    "word": "viento",
+    "language": "es"
+  },
+  {
+    "word": "fuego",
+    "language": "es"
+  },
+  {
+    "word": "tierra",
+    "language": "es"
+  },
+  {
+    "word": "agua",
+    "language": "es"
+  },
+  {
+    "word": "tiempo",
+    "language": "es"
+  },
+  {
+    "word": "día",
+    "language": "es"
+  },
+  {
+    "word": "noche",
+    "language": "es"
+  },
+  {
+    "word": "sueño",
+    "language": "es"
+  },
+  {
+    "word": "trabajo",
+    "language": "es"
+  },
+  {
+    "word": "ocio",
+    "language": "es"
+  },
+  {
+    "word": "portátil",
+    "language": "es"
+  },
+  {
+    "word": "ratón",
+    "language": "es"
+  },
+  {
+    "word": "botella",
+    "language": "es"
+  },
+  {
+    "word": "té",
+    "language": "es"
+  },
+  {
+    "word": "azúcar",
+    "language": "es"
+  },
+  {
+    "word": "pimienta",
+    "language": "es"
+  },
+  {
+    "word": "queso",
+    "language": "es"
+  },
+  {
+    "word": "mantequilla",
+    "language": "es"
+  },
+  {
+    "word": "leche",
+    "language": "es"
+  },
+  {
+    "word": "huevo",
+    "language": "es"
+  },
+  {
+    "word": "pollo",
+    "language": "es"
+  },
+  {
+    "word": "pescado",
+    "language": "es"
+  },
+  {
+    "word": "bosque",
+    "language": "es"
+  },
+  {
+    "word": "desierto",
+    "language": "es"
+  },
+  {
+    "word": "isla",
+    "language": "es"
+  },
+  {
+    "word": "puente",
+    "language": "es"
+  },
+  {
+    "word": "calle",
+    "language": "es"
+  },
+  {
+    "word": "plaza",
+    "language": "es"
+  },
+  {
+    "word": "museo",
+    "language": "es"
+  },
+  {
+    "word": "estación",
+    "language": "es"
+  },
+  {
+    "word": "aeropuerto",
+    "language": "es"
+  },
+  {
+    "word": "puerto",
+    "language": "es"
+  },
+  {
+    "word": "castillo",
+    "language": "es"
+  },
+  {
+    "word": "iglesia",
+    "language": "es"
+  },
+  {
+    "word": "playa",
+    "language": "es"
+  },
+  {
+    "word": "valle",
+    "language": "es"
+  },
+  {
+    "word": "piedra",
+    "language": "es"
+  },
+  {
+    "word": "madera",
+    "language": "es"
+  },
+  {
+    "word": "vidrio",
+    "language": "es"
+  },
+  {
+    "word": "historia",
+    "language": "es"
+  },
+  {
+    "word": "canción",
+    "language": "es"
+  },
+  {
+    "word": "palabra",
+    "language": "es"
+  },
+  {
+    "word": "lector",
+    "language": "es"
+  },
+  {
+    "word": "profesor",
+    "language": "es"
+  },
+  {
+    "word": "alumno",
+    "language": "es"
+  },
+  {
+    "word": "enfermero",
+    "language": "es"
+  },
+  {
+    "word": "ingeniero",
+    "language": "es"
+  },
+  {
+    "word": "diseñador",
+    "language": "es"
+  },
+  {
+    "word": "desarrollador",
+    "language": "es"
+  },
+  {
+    "word": "conductor",
+    "language": "es"
+  },
+  {
+    "word": "marinero",
+    "language": "es"
+  },
+  {
+    "word": "granjero",
+    "language": "es"
+  },
+  {
+    "word": "panadero",
+    "language": "es"
+  },
+  {
+    "word": "carnicero",
+    "language": "es"
+  },
+  {
+    "word": "camarero",
+    "language": "es"
+  },
+  {
+    "word": "cantante",
+    "language": "es"
+  },
+  {
+    "word": "bailarín",
+    "language": "es"
+  },
+  {
+    "word": "pelota",
+    "language": "es"
+  },
+  {
+    "word": "juego",
+    "language": "es"
+  },
+  {
+    "word": "equipo",
+    "language": "es"
+  },
+  {
+    "word": "partido",
+    "language": "es"
+  },
+  {
+    "word": "marcador",
+    "language": "es"
+  },
+  {
+    "word": "cancha",
+    "language": "es"
+  },
+  {
+    "word": "gimnasio",
+    "language": "es"
+  },
+  {
+    "word": "estadio",
+    "language": "es"
+  },
+  {
+    "word": "entrada",
+    "language": "es"
+  },
+  {
+    "word": "entrenador",
+    "language": "es"
+  },
+  {
+    "word": "entrenamiento",
+    "language": "es"
+  },
+  {
+    "word": "victoria",
+    "language": "es"
+  },
+  {
+    "word": "trofeo",
+    "language": "es"
+  },
+  {
+    "word": "pantalla",
+    "language": "es"
+  },
+  {
+    "word": "impresora",
+    "language": "es"
+  },
+  {
+    "word": "cargador",
+    "language": "es"
+  },
+  {
+    "word": "batería",
+    "language": "es"
+  },
+  {
+    "word": "enrutador",
+    "language": "es"
+  },
+  {
+    "word": "red",
+    "language": "es"
+  },
+  {
+    "word": "cámara",
+    "language": "es"
+  },
+  {
+    "word": "trípode",
+    "language": "es"
+  },
+  {
+    "word": "estudio",
+    "language": "es"
+  },
+  {
+    "word": "galería",
+    "language": "es"
+  },
+  {
+    "word": "periódico",
+    "language": "es"
+  },
+  {
+    "word": "artículo",
+    "language": "es"
+  },
+  {
+    "word": "fotografía",
+    "language": "es"
+  },
+  {
+    "word": "reco",
+    "language": "es"
+  },
+  {
+    "word": "bucu",
+    "language": "es"
+  },
+  {
+    "word": "doqui",
+    "language": "es"
+  },
+  {
+    "word": "lobosio",
+    "language": "es"
+  },
+  {
+    "word": "quebeba",
+    "language": "es"
+  },
+  {
+    "word": "babegua",
+    "language": "es"
+  },
+  {
+    "word": "guefo",
+    "language": "es"
+  },
+  {
+    "word": "quiri",
+    "language": "es"
+  },
+  {
+    "word": "fadi",
+    "language": "es"
+  },
+  {
+    "word": "lifi",
+    "language": "es"
+  },
+  {
+    "word": "calora",
+    "language": "es"
+  },
+  {
+    "word": "riafadu",
+    "language": "es"
+  },
+  {
+    "word": "ralu",
+    "language": "es"
+  },
+  {
+    "word": "lloñabo",
+    "language": "es"
+  },
+  {
+    "word": "daca",
+    "language": "es"
+  },
+  {
+    "word": "rileria",
+    "language": "es"
+  },
+  {
+    "word": "guabi",
+    "language": "es"
+  },
+  {
+    "word": "doria",
+    "language": "es"
+  },
+  {
+    "word": "fibibu",
+    "language": "es"
+  },
+  {
+    "word": "gueria",
+    "language": "es"
+  },
+  {
+    "word": "dela",
+    "language": "es"
+  },
+  {
+    "word": "dotio",
+    "language": "es"
+  },
+  {
+    "word": "rabu",
+    "language": "es"
+  },
+  {
+    "word": "daria",
+    "language": "es"
+  },
+  {
+    "word": "rialu",
+    "language": "es"
+  },
+  {
+    "word": "luco",
+    "language": "es"
+  },
+  {
+    "word": "quili",
+    "language": "es"
+  },
+  {
+    "word": "ceri",
+    "language": "es"
+  },
+  {
+    "word": "labefi",
+    "language": "es"
+  },
+  {
+    "word": "queduli",
+    "language": "es"
+  },
+  {
+    "word": "ridetio",
+    "language": "es"
+  },
+  {
+    "word": "casiofo",
+    "language": "es"
+  },
+  {
+    "word": "culu",
+    "language": "es"
+  },
+  {
+    "word": "lula",
+    "language": "es"
+  },
+  {
+    "word": "ceca",
+    "language": "es"
+  },
+  {
+    "word": "fice",
+    "language": "es"
+  },
+  {
+    "word": "cade",
+    "language": "es"
+  },
+  {
+    "word": "rollollo",
+    "language": "es"
+  },
+  {
+    "word": "cebeca",
+    "language": "es"
+  },
+  {
+    "word": "lloca",
+    "language": "es"
+  },
+  {
+    "word": "llofa",
+    "language": "es"
+  },
+  {
+    "word": "luda",
+    "language": "es"
+  },
+  {
+    "word": "fifu",
+    "language": "es"
+  },
+  {
+    "word": "quecu",
+    "language": "es"
+  },
+  {
+    "word": "refu",
+    "language": "es"
+  },
+  {
+    "word": "bulofe",
+    "language": "es"
+  },
+  {
+    "word": "quecio",
+    "language": "es"
+  },
+  {
+    "word": "ruce",
+    "language": "es"
+  },
+  {
+    "word": "lesiolu",
+    "language": "es"
+  },
+  {
+    "word": "role",
+    "language": "es"
+  },
+  {
+    "word": "ciocofu",
+    "language": "es"
+  },
+  {
+    "word": "ciodi",
+    "language": "es"
+  },
+  {
+    "word": "ladera",
+    "language": "es"
+  },
+  {
+    "word": "foque",
+    "language": "es"
+  },
+  {
+    "word": "lalu",
+    "language": "es"
+  },
+  {
+    "word": "riadi",
+    "language": "es"
+  },
+  {
+    "word": "llobe",
+    "language": "es"
+  },
+  {
+    "word": "dorofo",
+    "language": "es"
+  },
+  {
+    "word": "reque",
+    "language": "es"
+  },
+  {
+    "word": "fufa",
+    "language": "es"
+  },
+  {
+    "word": "curi",
+    "language": "es"
+  },
+  {
+    "word": "burocio",
+    "language": "es"
+  },
+  {
+    "word": "tiorague",
+    "language": "es"
+  },
+  {
+    "word": "guebilo",
+    "language": "es"
+  },
+  {
+    "word": "dasio",
+    "language": "es"
+  },
+  {
+    "word": "riara",
+    "language": "es"
+  },
+  {
+    "word": "cefe",
+    "language": "es"
+  },
+  {
+    "word": "quigua",
+    "language": "es"
+  },
+  {
+    "word": "rutioqui",
+    "language": "es"
+  },
+  {
+    "word": "libe",
+    "language": "es"
+  },
+  {
+    "word": "cefore",
+    "language": "es"
+  },
+  {
+    "word": "cicu",
+    "language": "es"
+  },
+  {
+    "word": "fule",
+    "language": "es"
+  },
+  {
+    "word": "doguaña",
+    "language": "es"
+  },
+  {
+    "word": "ñace",
+    "language": "es"
+  },
+  {
+    "word": "rolabu",
+    "language": "es"
+  },
+  {
+    "word": "bici",
+    "language": "es"
+  },
+  {
+    "word": "fagua",
+    "language": "es"
+  },
+  {
+    "word": "lloda",
+    "language": "es"
+  },
+  {
+    "word": "llori",
+    "language": "es"
+  },
+  {
+    "word": "durade",
+    "language": "es"
+  },
+  {
+    "word": "rira",
+    "language": "es"
+  },
+  {
+    "word": "siodi",
+    "language": "es"
+  },
+  {
+    "word": "tiorilu",
+    "language": "es"
+  },
+  {
+    "word": "dodo",
+    "language": "es"
+  },
+  {
+    "word": "buria",
+    "language": "es"
+  },
+  {
+    "word": "guede",
+    "language": "es"
+  },
+  {
+    "word": "ladi",
+    "language": "es"
+  },
+  {
+    "word": "cifeque",
+    "language": "es"
+  },
+  {
+    "word": "ciolu",
+    "language": "es"
+  },
+  {
+    "word": "tiocili",
+    "language": "es"
+  },
+  {
+    "word": "rusio",
+    "language": "es"
+  },
+  {
+    "word": "fusio",
+    "language": "es"
+  },
+  {
+    "word": "delo",
+    "language": "es"
+  },
+  {
+    "word": "quilu",
+    "language": "es"
+  },
+  {
+    "word": "ciocoria",
+    "language": "es"
+  },
+  {
+    "word": "rideque",
+    "language": "es"
+  },
+  {
+    "word": "focode",
+    "language": "es"
+  },
+  {
+    "word": "rosio",
+    "language": "es"
+  },
+  {
+    "word": "liba",
+    "language": "es"
+  },
+  {
+    "word": "codilu",
+    "language": "es"
+  },
+  {
+    "word": "requere",
+    "language": "es"
+  },
+  {
+    "word": "quedaca",
+    "language": "es"
+  },
+  {
+    "word": "fidu",
+    "language": "es"
+  },
+  {
+    "word": "lloquici",
+    "language": "es"
+  },
+  {
+    "word": "figue",
+    "language": "es"
+  },
+  {
+    "word": "guedori",
+    "language": "es"
+  },
+  {
+    "word": "rofe",
+    "language": "es"
+  },
+  {
+    "word": "caro",
+    "language": "es"
+  },
+  {
+    "word": "siori",
+    "language": "es"
+  },
+  {
+    "word": "sioco",
+    "language": "es"
+  },
+  {
+    "word": "dobo",
+    "language": "es"
+  },
+  {
+    "word": "riafi",
+    "language": "es"
+  },
+  {
+    "word": "fico",
+    "language": "es"
+  },
+  {
+    "word": "facu",
+    "language": "es"
+  },
+  {
+    "word": "curiafi",
+    "language": "es"
+  },
+  {
+    "word": "lurobu",
+    "language": "es"
+  },
+  {
+    "word": "loru",
+    "language": "es"
+  },
+  {
+    "word": "latioba",
+    "language": "es"
+  },
+  {
+    "word": "rido",
+    "language": "es"
+  },
+  {
+    "word": "filafo",
+    "language": "es"
+  },
+  {
+    "word": "lloria",
+    "language": "es"
+  },
+  {
+    "word": "riaque",
+    "language": "es"
+  },
+  {
+    "word": "bobi",
+    "language": "es"
+  },
+  {
+    "word": "baridi",
+    "language": "es"
+  },
+  {
+    "word": "calo",
+    "language": "es"
+  },
+  {
+    "word": "duri",
+    "language": "es"
+  },
+  {
+    "word": "ceba",
+    "language": "es"
+  },
+  {
+    "word": "ñabu",
+    "language": "es"
+  },
+  {
+    "word": "tiodu",
+    "language": "es"
+  },
+  {
+    "word": "babale",
+    "language": "es"
+  },
+  {
+    "word": "budulu",
+    "language": "es"
+  },
+  {
+    "word": "sioda",
+    "language": "es"
+  },
+  {
+    "word": "lidocu",
+    "language": "es"
+  },
+  {
+    "word": "siorodo",
+    "language": "es"
+  },
+  {
+    "word": "ceco",
+    "language": "es"
+  },
+  {
+    "word": "tiolu",
+    "language": "es"
+  },
+  {
+    "word": "fallo",
+    "language": "es"
+  },
+  {
+    "word": "befu",
+    "language": "es"
+  },
+  {
+    "word": "guacio",
+    "language": "es"
+  },
+  {
+    "word": "rafo",
+    "language": "es"
+  },
+  {
+    "word": "cifaque",
+    "language": "es"
+  },
+  {
+    "word": "guaba",
+    "language": "es"
+  },
+  {
+    "word": "laco",
+    "language": "es"
+  },
+  {
+    "word": "riarelo",
+    "language": "es"
+  },
+  {
+    "word": "tiobu",
+    "language": "es"
+  },
+  {
+    "word": "quire",
+    "language": "es"
+  },
+  {
+    "word": "racague",
+    "language": "es"
+  },
+  {
+    "word": "fica",
+    "language": "es"
+  },
+  {
+    "word": "caqui",
+    "language": "es"
+  },
+  {
+    "word": "cugue",
+    "language": "es"
+  },
+  {
+    "word": "ratio",
+    "language": "es"
+  },
+  {
+    "word": "furi",
+    "language": "es"
+  },
+  {
+    "word": "bofa",
+    "language": "es"
+  },
+  {
+    "word": "siociobo",
+    "language": "es"
+  },
+  {
+    "word": "deci",
+    "language": "es"
+  },
+  {
+    "word": "coba",
+    "language": "es"
+  },
+  {
+    "word": "queli",
+    "language": "es"
+  },
+  {
+    "word": "dalo",
+    "language": "es"
+  },
+  {
+    "word": "fici",
+    "language": "es"
+  },
+  {
+    "word": "leri",
+    "language": "es"
+  },
+  {
+    "word": "guabu",
+    "language": "es"
+  },
+  {
+    "word": "riabu",
+    "language": "es"
+  },
+  {
+    "word": "ruquilo",
+    "language": "es"
+  },
+  {
+    "word": "queria",
+    "language": "es"
+  },
+  {
+    "word": "loda",
+    "language": "es"
+  },
+  {
+    "word": "ceria",
+    "language": "es"
+  },
+  {
+    "word": "duqui",
+    "language": "es"
+  },
+  {
+    "word": "biba",
+    "language": "es"
+  },
+  {
+    "word": "biña",
+    "language": "es"
+  },
+  {
+    "word": "billo",
+    "language": "es"
+  },
+  {
+    "word": "dulafa",
+    "language": "es"
+  },
+  {
+    "word": "lafibu",
+    "language": "es"
+  },
+  {
+    "word": "ciqui",
+    "language": "es"
+  },
+  {
+    "word": "dedu",
+    "language": "es"
+  },
+  {
+    "word": "fofula",
+    "language": "es"
+  },
+  {
+    "word": "lloru",
+    "language": "es"
+  },
+  {
+    "word": "lodi",
+    "language": "es"
+  },
+  {
+    "word": "riafu",
+    "language": "es"
+  },
+  {
+    "word": "diguefa",
+    "language": "es"
+  },
+  {
+    "word": "dugue",
+    "language": "es"
+  },
+  {
+    "word": "bale",
+    "language": "es"
+  },
+  {
+    "word": "lufu",
+    "language": "es"
+  },
+  {
+    "word": "dogua",
+    "language": "es"
+  },
+  {
+    "word": "bidu",
+    "language": "es"
+  },
+  {
+    "word": "loruca",
+    "language": "es"
+  },
+  {
+    "word": "quico",
+    "language": "es"
+  },
+  {
+    "word": "butioria",
+    "language": "es"
+  },
+  {
+    "word": "fofe",
+    "language": "es"
+  },
+  {
+    "word": "rala",
+    "language": "es"
+  },
+  {
+    "word": "rofi",
+    "language": "es"
+  },
+  {
+    "word": "tioce",
+    "language": "es"
+  },
+  {
+    "word": "rulare",
+    "language": "es"
+  },
+  {
+    "word": "rofu",
+    "language": "es"
+  },
+  {
+    "word": "fecica",
+    "language": "es"
+  },
+  {
+    "word": "fucio",
+    "language": "es"
+  },
+  {
+    "word": "dola",
+    "language": "es"
+  },
+  {
+    "word": "llollofa",
+    "language": "es"
+  },
+  {
+    "word": "ciba",
+    "language": "es"
+  },
+  {
+    "word": "tiotio",
+    "language": "es"
+  },
+  {
+    "word": "bube",
+    "language": "es"
+  },
+  {
+    "word": "diro",
+    "language": "es"
+  },
+  {
+    "word": "cale",
+    "language": "es"
+  },
+  {
+    "word": "raquebe",
+    "language": "es"
+  },
+  {
+    "word": "rideli",
+    "language": "es"
+  },
+  {
+    "word": "rocu",
+    "language": "es"
+  },
+  {
+    "word": "siosio",
+    "language": "es"
+  },
+  {
+    "word": "redi",
+    "language": "es"
+  },
+  {
+    "word": "guebe",
+    "language": "es"
+  },
+  {
+    "word": "liñague",
+    "language": "es"
+  },
+  {
+    "word": "liriaqui",
+    "language": "es"
+  },
+  {
+    "word": "lufi",
+    "language": "es"
+  },
+  {
+    "word": "bela",
+    "language": "es"
+  },
+  {
+    "word": "ñagua",
+    "language": "es"
+  },
+  {
+    "word": "duria",
+    "language": "es"
+  },
+  {
+    "word": "lidede",
+    "language": "es"
+  },
+  {
+    "word": "tiola",
+    "language": "es"
+  },
+  {
+    "word": "tiobe",
+    "language": "es"
+  },
+  {
+    "word": "riaria",
+    "language": "es"
+  },
+  {
+    "word": "guefude",
+    "language": "es"
+  },
+  {
+    "word": "bicabo",
+    "language": "es"
+  },
+  {
+    "word": "ciodu",
+    "language": "es"
+  },
+  {
+    "word": "guaña",
+    "language": "es"
+  },
+  {
+    "word": "lesio",
+    "language": "es"
+  },
+  {
+    "word": "cutio",
+    "language": "es"
+  },
+  {
+    "word": "bulo",
+    "language": "es"
+  },
+  {
+    "word": "tiocele",
+    "language": "es"
+  },
+  {
+    "word": "rique",
+    "language": "es"
+  },
+  {
+    "word": "dello",
+    "language": "es"
+  },
+  {
+    "word": "dutio",
+    "language": "es"
+  },
+  {
+    "word": "code",
+    "language": "es"
+  },
+  {
+    "word": "decio",
+    "language": "es"
+  },
+  {
+    "word": "siodu",
+    "language": "es"
+  },
+  {
+    "word": "bufa",
+    "language": "es"
+  },
+  {
+    "word": "lero",
+    "language": "es"
+  },
+  {
+    "word": "buli",
+    "language": "es"
+  },
+  {
+    "word": "dareque",
+    "language": "es"
+  },
+  {
+    "word": "liguelu",
+    "language": "es"
+  },
+  {
+    "word": "ñaria",
+    "language": "es"
+  },
+  {
+    "word": "lafe",
+    "language": "es"
+  },
+  {
+    "word": "ciosio",
+    "language": "es"
+  },
+  {
+    "word": "berida",
+    "language": "es"
+  },
+  {
+    "word": "daboce",
+    "language": "es"
+  },
+  {
+    "word": "dodi",
+    "language": "es"
+  },
+  {
+    "word": "lloguefe",
+    "language": "es"
+  },
+  {
+    "word": "cubolo",
+    "language": "es"
+  },
+  {
+    "word": "cioña",
+    "language": "es"
+  },
+  {
+    "word": "cebe",
+    "language": "es"
+  },
+  {
+    "word": "dafo",
+    "language": "es"
+  },
+  {
+    "word": "ñaci",
+    "language": "es"
+  },
+  {
+    "word": "raña",
+    "language": "es"
+  },
+  {
+    "word": "fecague",
+    "language": "es"
+  },
+  {
+    "word": "delolu",
+    "language": "es"
+  },
+  {
+    "word": "dero",
+    "language": "es"
+  },
+  {
+    "word": "fero",
+    "language": "es"
+  },
+  {
+    "word": "fedufi",
+    "language": "es"
+  },
+  {
+    "word": "ligue",
+    "language": "es"
+  },
+  {
+    "word": "tiodullo",
+    "language": "es"
+  },
+  {
+    "word": "lugua",
+    "language": "es"
+  },
+  {
+    "word": "gueñaria",
+    "language": "es"
+  },
+  {
+    "word": "ñafu",
+    "language": "es"
+  },
+  {
+    "word": "rabi",
+    "language": "es"
+  },
+  {
+    "word": "ciro",
+    "language": "es"
+  },
+  {
+    "word": "dado",
+    "language": "es"
+  },
+  {
+    "word": "cobi",
+    "language": "es"
+  },
+  {
+    "word": "caridi",
+    "language": "es"
+  },
+  {
+    "word": "ciofe",
+    "language": "es"
+  },
+  {
+    "word": "llorallo",
+    "language": "es"
+  },
+  {
+    "word": "figua",
+    "language": "es"
+  },
+  {
+    "word": "basiotio",
+    "language": "es"
+  },
+  {
+    "word": "cirecu",
+    "language": "es"
+  },
+  {
+    "word": "riatio",
+    "language": "es"
+  },
+  {
+    "word": "fogue",
+    "language": "es"
+  },
+  {
+    "word": "queriacio",
+    "language": "es"
+  },
+  {
+    "word": "bidefi",
+    "language": "es"
+  },
+  {
+    "word": "cusiocio",
+    "language": "es"
+  },
+  {
+    "word": "birale",
+    "language": "es"
+  },
+  {
+    "word": "boña",
+    "language": "es"
+  },
+  {
+    "word": "lobe",
+    "language": "es"
+  },
+  {
+    "word": "fufu",
+    "language": "es"
+  },
+  {
+    "word": "quece",
+    "language": "es"
+  },
+  {
+    "word": "lafire",
+    "language": "es"
+  },
+  {
+    "word": "boqui",
+    "language": "es"
+  },
+  {
+    "word": "bufu",
+    "language": "es"
+  },
+  {
+    "word": "coguaria",
+    "language": "es"
+  },
+  {
+    "word": "dedi",
+    "language": "es"
+  },
+  {
+    "word": "difi",
+    "language": "es"
+  },
+  {
+    "word": "cibefa",
+    "language": "es"
+  },
+  {
+    "word": "deñatio",
+    "language": "es"
+  },
+  {
+    "word": "lida",
+    "language": "es"
+  },
+  {
+    "word": "lubo",
+    "language": "es"
+  },
+  {
+    "word": "riado",
+    "language": "es"
+  },
+  {
+    "word": "dudo",
+    "language": "es"
+  },
+  {
+    "word": "requi",
+    "language": "es"
+  },
+  {
+    "word": "baña",
+    "language": "es"
+  },
+  {
+    "word": "dufe",
+    "language": "es"
+  },
+  {
+    "word": "firi",
+    "language": "es"
+  },
+  {
+    "word": "lirufe",
+    "language": "es"
+  },
+  {
+    "word": "tioceba",
+    "language": "es"
+  },
+  {
+    "word": "llocio",
+    "language": "es"
+  },
+  {
+    "word": "fuce",
+    "language": "es"
+  },
+  {
+    "word": "bulefi",
+    "language": "es"
+  },
+  {
+    "word": "fife",
+    "language": "es"
+  },
+  {
+    "word": "dicu",
+    "language": "es"
+  },
+  {
+    "word": "bocio",
+    "language": "es"
+  },
+  {
+    "word": "lacobe",
+    "language": "es"
+  },
+  {
+    "word": "fofere",
+    "language": "es"
+  },
+  {
+    "word": "lubitio",
+    "language": "es"
+  },
+  {
+    "word": "liquifu",
+    "language": "es"
+  },
+  {
+    "word": "llode",
+    "language": "es"
+  },
+  {
+    "word": "ceña",
+    "language": "es"
+  },
+  {
+    "word": "fello",
+    "language": "es"
+  },
+  {
+    "word": "fetio",
+    "language": "es"
+  },
+  {
+    "word": "ruci",
+    "language": "es"
+  },
+  {
+    "word": "botiotio",
+    "language": "es"
+  },
+  {
+    "word": "ñadi",
+    "language": "es"
+  },
+  {
+    "word": "codi",
+    "language": "es"
+  },
+  {
+    "word": "reria",
+    "language": "es"
+  },
+  {
+    "word": "culade",
+    "language": "es"
+  },
+  {
+    "word": "quele",
+    "language": "es"
+  },
+  {
+    "word": "queca",
+    "language": "es"
+  },
+  {
+    "word": "rariña",
+    "language": "es"
+  },
+  {
+    "word": "babigue",
+    "language": "es"
+  },
+  {
+    "word": "loba",
+    "language": "es"
+  },
+  {
+    "word": "guadi",
+    "language": "es"
+  },
+  {
+    "word": "bafa",
+    "language": "es"
+  },
+  {
+    "word": "guaciogua",
+    "language": "es"
+  },
+  {
+    "word": "dudu",
+    "language": "es"
+  },
+  {
+    "word": "dobe",
+    "language": "es"
+  },
+  {
+    "word": "lufe",
+    "language": "es"
+  },
+  {
+    "word": "ciobo",
+    "language": "es"
+  },
+  {
+    "word": "bebo",
+    "language": "es"
+  },
+  {
+    "word": "rero",
+    "language": "es"
+  },
+  {
+    "word": "cillofe",
+    "language": "es"
+  },
+  {
+    "word": "cudoba",
+    "language": "es"
+  },
+  {
+    "word": "siocio",
+    "language": "es"
+  },
+  {
+    "word": "fegua",
+    "language": "es"
+  },
+  {
+    "word": "lire",
+    "language": "es"
+  },
+  {
+    "word": "dabi",
+    "language": "es"
+  },
+  {
+    "word": "doñale",
+    "language": "es"
+  },
+  {
+    "word": "baba",
+    "language": "es"
+  },
+  {
+    "word": "ciria",
+    "language": "es"
+  },
+  {
+    "word": "cucaqui",
+    "language": "es"
+  },
+  {
+    "word": "debi",
+    "language": "es"
+  },
+  {
+    "word": "cicebi",
+    "language": "es"
+  },
+  {
+    "word": "coda",
+    "language": "es"
+  },
+  {
+    "word": "rarufi",
+    "language": "es"
+  },
+  {
+    "word": "ñareda",
+    "language": "es"
+  },
+  {
+    "word": "cobo",
+    "language": "es"
+  },
+  {
+    "word": "cere",
+    "language": "es"
+  },
+  {
+    "word": "riarode",
+    "language": "es"
+  },
+  {
+    "word": "lisiobe",
+    "language": "es"
+  },
+  {
+    "word": "ñaque",
+    "language": "es"
+  },
+  {
+    "word": "bufe",
+    "language": "es"
+  },
+  {
+    "word": "bagua",
+    "language": "es"
+  },
+  {
+    "word": "legua",
+    "language": "es"
+  },
+  {
+    "word": "rifa",
+    "language": "es"
+  },
+  {
+    "word": "lilucu",
+    "language": "es"
+  },
+  {
+    "word": "quedabu",
+    "language": "es"
+  },
+  {
+    "word": "lafale",
+    "language": "es"
+  },
+  {
+    "word": "llolu",
+    "language": "es"
+  },
+  {
+    "word": "facaru",
+    "language": "es"
+  },
+  {
+    "word": "riaroca",
+    "language": "es"
+  },
+  {
+    "word": "rolaci",
+    "language": "es"
+  },
+  {
+    "word": "becera",
+    "language": "es"
+  },
+  {
+    "word": "billollo",
+    "language": "es"
+  },
+  {
+    "word": "cacio",
+    "language": "es"
+  },
+  {
+    "word": "quillo",
+    "language": "es"
+  },
+  {
+    "word": "rule",
+    "language": "es"
+  },
+  {
+    "word": "lellosio",
+    "language": "es"
+  },
+  {
+    "word": "loroci",
+    "language": "es"
+  },
+  {
+    "word": "lifo",
+    "language": "es"
+  },
+  {
+    "word": "cebi",
+    "language": "es"
+  },
+  {
+    "word": "queco",
+    "language": "es"
+  },
+  {
+    "word": "cefesio",
+    "language": "es"
+  },
+  {
+    "word": "dorudi",
+    "language": "es"
+  },
+  {
+    "word": "tioci",
+    "language": "es"
+  },
+  {
+    "word": "queba",
+    "language": "es"
+  },
+  {
+    "word": "quidetio",
+    "language": "es"
+  },
+  {
+    "word": "ciociola",
+    "language": "es"
+  },
+  {
+    "word": "reciofa",
+    "language": "es"
+  },
+  {
+    "word": "rale",
+    "language": "es"
+  },
+  {
+    "word": "roco",
+    "language": "es"
+  },
+  {
+    "word": "recio",
+    "language": "es"
+  },
+  {
+    "word": "llola",
+    "language": "es"
+  },
+  {
+    "word": "lico",
+    "language": "es"
+  },
+  {
+    "word": "quigue",
+    "language": "es"
+  },
+  {
+    "word": "cili",
+    "language": "es"
+  },
+  {
+    "word": "tioriare",
+    "language": "es"
+  },
+  {
+    "word": "riba",
+    "language": "es"
+  },
+  {
+    "word": "belu",
+    "language": "es"
+  },
+  {
+    "word": "cane",
+    "language": "it"
+  },
+  {
+    "word": "finestra",
+    "language": "it"
+  },
+  {
+    "word": "amicizia",
+    "language": "it"
+  },
+  {
+    "word": "albero",
+    "language": "it"
+  },
+  {
+    "word": "fiume",
+    "language": "it"
+  },
+  {
+    "word": "montagna",
+    "language": "it"
+  },
+  {
+    "word": "pane",
+    "language": "it"
+  },
+  {
+    "word": "scuola",
+    "language": "it"
+  },
+  {
+    "word": "città",
+    "language": "it"
+  },
+  {
+    "word": "villaggio",
+    "language": "it"
+  },
+  {
+    "word": "strada",
+    "language": "it"
+  },
+  {
+    "word": "auto",
+    "language": "it"
+  },
+  {
+    "word": "treno",
+    "language": "it"
+  },
+  {
+    "word": "aereo",
+    "language": "it"
+  },
+  {
+    "word": "telefono",
+    "language": "it"
+  },
+  {
+    "word": "musica",
+    "language": "it"
+  },
+  {
+    "word": "film",
+    "language": "it"
+  },
+  {
+    "word": "amico",
+    "language": "it"
+  },
+  {
+    "word": "famiglia",
+    "language": "it"
+  },
+  {
+    "word": "giardino",
+    "language": "it"
+  },
+  {
+    "word": "fiore",
+    "language": "it"
+  },
+  {
+    "word": "sole",
+    "language": "it"
+  },
+  {
+    "word": "stella",
+    "language": "it"
+  },
+  {
+    "word": "nuvola",
+    "language": "it"
+  },
+  {
+    "word": "pioggia",
+    "language": "it"
+  },
+  {
+    "word": "fuoco",
+    "language": "it"
+  },
+  {
+    "word": "acqua",
+    "language": "it"
+  },
+  {
+    "word": "giorno",
+    "language": "it"
+  },
+  {
+    "word": "notte",
+    "language": "it"
+  },
+  {
+    "word": "sogno",
+    "language": "it"
+  },
+  {
+    "word": "lavoro",
+    "language": "it"
+  },
+  {
+    "word": "svago",
+    "language": "it"
+  },
+  {
+    "word": "tastiera",
+    "language": "it"
+  },
+  {
+    "word": "portatile",
+    "language": "it"
+  },
+  {
+    "word": "bottiglia",
+    "language": "it"
+  },
+  {
+    "word": "caffè",
+    "language": "it"
+  },
+  {
+    "word": "tè",
+    "language": "it"
+  },
+  {
+    "word": "zucchero",
+    "language": "it"
+  },
+  {
+    "word": "sale",
+    "language": "it"
+  },
+  {
+    "word": "pepe",
+    "language": "it"
+  },
+  {
+    "word": "formaggio",
+    "language": "it"
+  },
+  {
+    "word": "burro",
+    "language": "it"
+  },
+  {
+    "word": "latte",
+    "language": "it"
+  },
+  {
+    "word": "uovo",
+    "language": "it"
+  },
+  {
+    "word": "manzo",
+    "language": "it"
+  },
+  {
+    "word": "pesce",
+    "language": "it"
+  },
+  {
+    "word": "bicicletta",
+    "language": "it"
+  },
+  {
+    "word": "foresta",
+    "language": "it"
+  },
+  {
+    "word": "isola",
+    "language": "it"
+  },
+  {
+    "word": "via",
+    "language": "it"
+  },
+  {
+    "word": "mercato",
+    "language": "it"
+  },
+  {
+    "word": "piazza",
+    "language": "it"
+  },
+  {
+    "word": "ospedale",
+    "language": "it"
+  },
+  {
+    "word": "stazione",
+    "language": "it"
+  },
+  {
+    "word": "parco",
+    "language": "it"
+  },
+  {
+    "word": "castello",
+    "language": "it"
+  },
+  {
+    "word": "chiesa",
+    "language": "it"
+  },
+  {
+    "word": "tempio",
+    "language": "it"
+  },
+  {
+    "word": "spiaggia",
+    "language": "it"
+  },
+  {
+    "word": "collina",
+    "language": "it"
+  },
+  {
+    "word": "pietra",
+    "language": "it"
+  },
+  {
+    "word": "legno",
+    "language": "it"
+  },
+  {
+    "word": "metallo",
+    "language": "it"
+  },
+  {
+    "word": "vetro",
+    "language": "it"
+  },
+  {
+    "word": "lettera",
+    "language": "it"
+  },
+  {
+    "word": "pagina",
+    "language": "it"
+  },
+  {
+    "word": "capitolo",
+    "language": "it"
+  },
+  {
+    "word": "storia",
+    "language": "it"
+  },
+  {
+    "word": "poesia",
+    "language": "it"
+  },
+  {
+    "word": "canzone",
+    "language": "it"
+  },
+  {
+    "word": "voce",
+    "language": "it"
+  },
+  {
+    "word": "lingua",
+    "language": "it"
+  },
+  {
+    "word": "parola",
+    "language": "it"
+  },
+  {
+    "word": "oratore",
+    "language": "it"
+  },
+  {
+    "word": "scrittore",
+    "language": "it"
+  },
+  {
+    "word": "lettore",
+    "language": "it"
+  },
+  {
+    "word": "insegnante",
+    "language": "it"
+  },
+  {
+    "word": "studente",
+    "language": "it"
+  },
+  {
+    "word": "medico",
+    "language": "it"
+  },
+  {
+    "word": "infermiere",
+    "language": "it"
+  },
+  {
+    "word": "ingegnere",
+    "language": "it"
+  },
+  {
+    "word": "sviluppatore",
+    "language": "it"
+  },
+  {
+    "word": "pittore",
+    "language": "it"
+  },
+  {
+    "word": "autista",
+    "language": "it"
+  },
+  {
+    "word": "pilota",
+    "language": "it"
+  },
+  {
+    "word": "marinaio",
+    "language": "it"
+  },
+  {
+    "word": "contadino",
+    "language": "it"
+  },
+  {
+    "word": "fornaio",
+    "language": "it"
+  },
+  {
+    "word": "macellaio",
+    "language": "it"
+  },
+  {
+    "word": "cameriere",
+    "language": "it"
+  },
+  {
+    "word": "attore",
+    "language": "it"
+  },
+  {
+    "word": "ballerino",
+    "language": "it"
+  },
+  {
+    "word": "palla",
+    "language": "it"
+  },
+  {
+    "word": "gioco",
+    "language": "it"
+  },
+  {
+    "word": "squadra",
+    "language": "it"
+  },
+  {
+    "word": "partita",
+    "language": "it"
+  },
+  {
+    "word": "punteggio",
+    "language": "it"
+  },
+  {
+    "word": "anello",
+    "language": "it"
+  },
+  {
+    "word": "palestra",
+    "language": "it"
+  },
+  {
+    "word": "stadio",
+    "language": "it"
+  },
+  {
+    "word": "biglietto",
+    "language": "it"
+  },
+  {
+    "word": "panchina",
+    "language": "it"
+  },
+  {
+    "word": "arbitro",
+    "language": "it"
+  },
+  {
+    "word": "allenatore",
+    "language": "it"
+  },
+  {
+    "word": "allenamento",
+    "language": "it"
+  },
+  {
+    "word": "vittoria",
+    "language": "it"
+  },
+  {
+    "word": "sconfitta",
+    "language": "it"
+  },
+  {
+    "word": "schermo",
+    "language": "it"
+  },
+  {
+    "word": "stampante",
+    "language": "it"
+  },
+  {
+    "word": "cavo",
+    "language": "it"
+  },
+  {
+    "word": "caricatore",
+    "language": "it"
+  },
+  {
+    "word": "batteria",
+    "language": "it"
+  },
+  {
+    "word": "fotocamera",
+    "language": "it"
+  },
+  {
+    "word": "obiettivo",
+    "language": "it"
+  },
+  {
+    "word": "treppiede",
+    "language": "it"
+  },
+  {
+    "word": "galleria",
+    "language": "it"
+  },
+  {
+    "word": "rivista",
+    "language": "it"
+  },
+  {
+    "word": "giornale",
+    "language": "it"
+  },
+  {
+    "word": "articolo",
+    "language": "it"
+  },
+  {
+    "word": "editore",
+    "language": "it"
+  },
+  {
+    "word": "fida",
+    "language": "it"
+  },
+  {
+    "word": "fecu",
+    "language": "it"
+  },
+  {
+    "word": "linotto",
+    "language": "it"
+  },
+  {
+    "word": "ttolu",
+    "language": "it"
+  },
+  {
+    "word": "giafo",
+    "language": "it"
+  },
+  {
+    "word": "lattobo",
+    "language": "it"
+  },
+  {
+    "word": "dulotta",
+    "language": "it"
+  },
+  {
+    "word": "debude",
+    "language": "it"
+  },
+  {
+    "word": "giaci",
+    "language": "it"
+  },
+  {
+    "word": "birifi",
+    "language": "it"
+  },
+  {
+    "word": "cubicu",
+    "language": "it"
+  },
+  {
+    "word": "rrabo",
+    "language": "it"
+  },
+  {
+    "word": "ciollo",
+    "language": "it"
+  },
+  {
+    "word": "bula",
+    "language": "it"
+  },
+  {
+    "word": "degio",
+    "language": "it"
+  },
+  {
+    "word": "giada",
+    "language": "it"
+  },
+  {
+    "word": "siosiora",
+    "language": "it"
+  },
+  {
+    "word": "lele",
+    "language": "it"
+  },
+  {
+    "word": "ttobaci",
+    "language": "it"
+  },
+  {
+    "word": "rofa",
+    "language": "it"
+  },
+  {
+    "word": "bila",
+    "language": "it"
+  },
+  {
+    "word": "cilufe",
+    "language": "it"
+  },
+  {
+    "word": "begio",
+    "language": "it"
+  },
+  {
+    "word": "giagia",
+    "language": "it"
+  },
+  {
+    "word": "ciobifo",
+    "language": "it"
+  },
+  {
+    "word": "lagia",
+    "language": "it"
+  },
+  {
+    "word": "cube",
+    "language": "it"
+  },
+  {
+    "word": "lebica",
+    "language": "it"
+  },
+  {
+    "word": "bode",
+    "language": "it"
+  },
+  {
+    "word": "ttobu",
+    "language": "it"
+  },
+  {
+    "word": "fere",
+    "language": "it"
+  },
+  {
+    "word": "rorari",
+    "language": "it"
+  },
+  {
+    "word": "sioba",
+    "language": "it"
+  },
+  {
+    "word": "ttabi",
+    "language": "it"
+  },
+  {
+    "word": "ligia",
+    "language": "it"
+  },
+  {
+    "word": "rabecia",
+    "language": "it"
+  },
+  {
+    "word": "rasio",
+    "language": "it"
+  },
+  {
+    "word": "cufu",
+    "language": "it"
+  },
+  {
+    "word": "batto",
+    "language": "it"
+  },
+  {
+    "word": "cibi",
+    "language": "it"
+  },
+  {
+    "word": "llorra",
+    "language": "it"
+  },
+  {
+    "word": "siottoca",
+    "language": "it"
+  },
+  {
+    "word": "doli",
+    "language": "it"
+  },
+  {
+    "word": "regia",
+    "language": "it"
+  },
+  {
+    "word": "linofe",
+    "language": "it"
+  },
+  {
+    "word": "cide",
+    "language": "it"
+  },
+  {
+    "word": "ttoru",
+    "language": "it"
+  },
+  {
+    "word": "fobu",
+    "language": "it"
+  },
+  {
+    "word": "lelico",
+    "language": "it"
+  },
+  {
+    "word": "cefo",
+    "language": "it"
+  },
+  {
+    "word": "dila",
+    "language": "it"
+  },
+  {
+    "word": "rolelino",
+    "language": "it"
+  },
+  {
+    "word": "ttacu",
+    "language": "it"
+  },
+  {
+    "word": "lari",
+    "language": "it"
+  },
+  {
+    "word": "bala",
+    "language": "it"
+  },
+  {
+    "word": "loco",
+    "language": "it"
+  },
+  {
+    "word": "ciaru",
+    "language": "it"
+  },
+  {
+    "word": "lifucio",
+    "language": "it"
+  },
+  {
+    "word": "derra",
+    "language": "it"
+  },
+  {
+    "word": "febu",
+    "language": "it"
+  },
+  {
+    "word": "begia",
+    "language": "it"
+  },
+  {
+    "word": "ttatta",
+    "language": "it"
+  },
+  {
+    "word": "ttadobi",
+    "language": "it"
+  },
+  {
+    "word": "culora",
+    "language": "it"
+  },
+  {
+    "word": "ttafo",
+    "language": "it"
+  },
+  {
+    "word": "rugia",
+    "language": "it"
+  },
+  {
+    "word": "falino",
+    "language": "it"
+  },
+  {
+    "word": "giaco",
+    "language": "it"
+  },
+  {
+    "word": "dadello",
+    "language": "it"
+  },
+  {
+    "word": "ciali",
+    "language": "it"
+  },
+  {
+    "word": "ducio",
+    "language": "it"
+  },
+  {
+    "word": "dubi",
+    "language": "it"
+  },
+  {
+    "word": "giolo",
+    "language": "it"
+  },
+  {
+    "word": "ciarubi",
+    "language": "it"
+  },
+  {
+    "word": "fetta",
+    "language": "it"
+  },
+  {
+    "word": "ttabu",
+    "language": "it"
+  },
+  {
+    "word": "ludu",
+    "language": "it"
+  },
+  {
+    "word": "lilicio",
+    "language": "it"
+  },
+  {
+    "word": "rrabagia",
+    "language": "it"
+  },
+  {
+    "word": "bugia",
+    "language": "it"
+  },
+  {
+    "word": "dure",
+    "language": "it"
+  },
+  {
+    "word": "cicia",
+    "language": "it"
+  },
+  {
+    "word": "ciadotta",
+    "language": "it"
+  },
+  {
+    "word": "rebe",
+    "language": "it"
+  },
+  {
+    "word": "bico",
+    "language": "it"
+  },
+  {
+    "word": "cogia",
+    "language": "it"
+  },
+  {
+    "word": "llocu",
+    "language": "it"
+  },
+  {
+    "word": "giora",
+    "language": "it"
+  },
+  {
+    "word": "rorra",
+    "language": "it"
+  },
+  {
+    "word": "ciadadu",
+    "language": "it"
+  },
+  {
+    "word": "rracutta",
+    "language": "it"
+  },
+  {
+    "word": "linogia",
+    "language": "it"
+  },
+  {
+    "word": "dale",
+    "language": "it"
+  },
+  {
+    "word": "xx",
+    "language": "it"
+  },
+  {
+    "word": "giogia",
+    "language": "it"
+  },
+  {
+    "word": "currace",
+    "language": "it"
+  },
+  {
+    "word": "cialino",
+    "language": "it"
+  },
+  {
+    "word": "siogia",
+    "language": "it"
+  },
+  {
+    "word": "cacia",
+    "language": "it"
+  },
+  {
+    "word": "rrasio",
+    "language": "it"
+  },
+  {
+    "word": "rigio",
+    "language": "it"
+  },
+  {
+    "word": "lobigio",
+    "language": "it"
+  },
+  {
+    "word": "ducialu",
+    "language": "it"
+  },
+  {
+    "word": "ttallo",
+    "language": "it"
+  },
+  {
+    "word": "ciadu",
+    "language": "it"
+  },
+  {
+    "word": "forra",
+    "language": "it"
+  },
+  {
+    "word": "fediba",
+    "language": "it"
+  },
+  {
+    "word": "llogio",
+    "language": "it"
+  },
+  {
+    "word": "gioba",
+    "language": "it"
+  },
+  {
+    "word": "dolare",
+    "language": "it"
+  },
+  {
+    "word": "cecu",
+    "language": "it"
+  },
+  {
+    "word": "ttafefe",
+    "language": "it"
+  },
+  {
+    "word": "llololino",
+    "language": "it"
+  },
+  {
+    "word": "rado",
+    "language": "it"
+  },
+  {
+    "word": "ttottocia",
+    "language": "it"
+  },
+  {
+    "word": "lotto",
+    "language": "it"
+  },
+  {
+    "word": "fefullo",
+    "language": "it"
+  },
+  {
+    "word": "duro",
+    "language": "it"
+  },
+  {
+    "word": "cedo",
+    "language": "it"
+  },
+  {
+    "word": "lettolino",
+    "language": "it"
+  },
+  {
+    "word": "dalu",
+    "language": "it"
+  },
+  {
+    "word": "cacu",
+    "language": "it"
+  },
+  {
+    "word": "rrarica",
+    "language": "it"
+  },
+  {
+    "word": "fedu",
+    "language": "it"
+  },
+  {
+    "word": "carra",
+    "language": "it"
+  },
+  {
+    "word": "lura",
+    "language": "it"
+  },
+  {
+    "word": "cioro",
+    "language": "it"
+  },
+  {
+    "word": "digio",
+    "language": "it"
+  },
+  {
+    "word": "linoda",
+    "language": "it"
+  },
+  {
+    "word": "lofa",
+    "language": "it"
+  },
+  {
+    "word": "rali",
+    "language": "it"
+  },
+  {
+    "word": "rattadi",
+    "language": "it"
+  },
+  {
+    "word": "ttotta",
+    "language": "it"
+  },
+  {
+    "word": "rradi",
+    "language": "it"
+  },
+  {
+    "word": "ralloba",
+    "language": "it"
+  },
+  {
+    "word": "siollo",
+    "language": "it"
+  },
+  {
+    "word": "rolu",
+    "language": "it"
+  },
+  {
+    "word": "faleru",
+    "language": "it"
+  },
+  {
+    "word": "ttabecia",
+    "language": "it"
+  },
+  {
+    "word": "dudula",
+    "language": "it"
+  },
+  {
+    "word": "ligiosio",
+    "language": "it"
+  },
+  {
+    "word": "fefa",
+    "language": "it"
+  },
+  {
+    "word": "cara",
+    "language": "it"
+  },
+  {
+    "word": "butto",
+    "language": "it"
+  },
+  {
+    "word": "ciala",
+    "language": "it"
+  },
+  {
+    "word": "dollo",
+    "language": "it"
+  },
+  {
+    "word": "difafa",
+    "language": "it"
+  },
+  {
+    "word": "dodu",
+    "language": "it"
+  },
+  {
+    "word": "siobi",
+    "language": "it"
+  },
+  {
+    "word": "lolinola",
+    "language": "it"
+  },
+  {
+    "word": "lloficio",
+    "language": "it"
+  },
+  {
+    "word": "giafi",
+    "language": "it"
+  },
+  {
+    "word": "dulloco",
+    "language": "it"
+  },
+  {
+    "word": "giori",
+    "language": "it"
+  },
+  {
+    "word": "siobigia",
+    "language": "it"
+  },
+  {
+    "word": "rade",
+    "language": "it"
+  },
+  {
+    "word": "cigioru",
+    "language": "it"
+  },
+  {
+    "word": "lutta",
+    "language": "it"
+  },
+  {
+    "word": "lalo",
+    "language": "it"
+  },
+  {
+    "word": "detto",
+    "language": "it"
+  },
+  {
+    "word": "linolelo",
+    "language": "it"
+  },
+  {
+    "word": "ciori",
+    "language": "it"
+  },
+  {
+    "word": "relo",
+    "language": "it"
+  },
+  {
+    "word": "rafi",
+    "language": "it"
+  },
+  {
+    "word": "delloco",
+    "language": "it"
+  },
+  {
+    "word": "cefi",
+    "language": "it"
+  },
+  {
+    "word": "ttori",
+    "language": "it"
+  },
+  {
+    "word": "dicucu",
+    "language": "it"
+  },
+  {
+    "word": "badere",
+    "language": "it"
+  },
+  {
+    "word": "cogiosio",
+    "language": "it"
+  },
+  {
+    "word": "ciofu",
+    "language": "it"
+  },
+  {
+    "word": "ttollo",
+    "language": "it"
+  },
+  {
+    "word": "bodo",
+    "language": "it"
+  },
+  {
+    "word": "ciace",
+    "language": "it"
+  },
+  {
+    "word": "lefelo",
+    "language": "it"
+  },
+  {
+    "word": "ttotto",
+    "language": "it"
+  },
+  {
+    "word": "cilirra",
+    "language": "it"
+  },
+  {
+    "word": "llollo",
+    "language": "it"
+  },
+  {
+    "word": "foli",
+    "language": "it"
+  },
+  {
+    "word": "giacio",
+    "language": "it"
+  },
+  {
+    "word": "calulino",
+    "language": "it"
+  },
+  {
+    "word": "rucu",
+    "language": "it"
+  },
+  {
+    "word": "lere",
+    "language": "it"
+  },
+  {
+    "word": "bucada",
+    "language": "it"
+  },
+  {
+    "word": "dula",
+    "language": "it"
+  },
+  {
+    "word": "fofi",
+    "language": "it"
+  },
+  {
+    "word": "firolo",
+    "language": "it"
+  },
+  {
+    "word": "redade",
+    "language": "it"
+  },
+  {
+    "word": "cofa",
+    "language": "it"
+  },
+  {
+    "word": "cado",
+    "language": "it"
+  },
+  {
+    "word": "bucia",
+    "language": "it"
+  },
+  {
+    "word": "calu",
+    "language": "it"
+  },
+  {
+    "word": "dufa",
+    "language": "it"
+  },
+  {
+    "word": "gioda",
+    "language": "it"
+  },
+  {
+    "word": "ttoro",
+    "language": "it"
+  },
+  {
+    "word": "siode",
+    "language": "it"
+  },
+  {
+    "word": "llorigio",
+    "language": "it"
+  },
+  {
+    "word": "licia",
+    "language": "it"
+  },
+  {
+    "word": "lore",
+    "language": "it"
+  },
+  {
+    "word": "bagio",
+    "language": "it"
+  },
+  {
+    "word": "siobacio",
+    "language": "it"
+  },
+  {
+    "word": "fubari",
+    "language": "it"
+  },
+  {
+    "word": "rradu",
+    "language": "it"
+  },
+  {
+    "word": "ttolo",
+    "language": "it"
+  },
+  {
+    "word": "retto",
+    "language": "it"
+  },
+  {
+    "word": "rafada",
+    "language": "it"
+  },
+  {
+    "word": "ludufe",
+    "language": "it"
+  },
+  {
+    "word": "fosio",
+    "language": "it"
+  },
+  {
+    "word": "deco",
+    "language": "it"
+  },
+  {
+    "word": "ciru",
+    "language": "it"
+  },
+  {
+    "word": "filinocio",
+    "language": "it"
+  },
+  {
+    "word": "labe",
+    "language": "it"
+  },
+  {
+    "word": "bosio",
+    "language": "it"
+  },
+  {
+    "word": "dece",
+    "language": "it"
+  },
+  {
+    "word": "baduca",
+    "language": "it"
+  },
+  {
+    "word": "bacio",
+    "language": "it"
+  },
+  {
+    "word": "ciolo",
+    "language": "it"
+  },
+  {
+    "word": "bileca",
+    "language": "it"
+  },
+  {
+    "word": "bofi",
+    "language": "it"
+  },
+  {
+    "word": "busiocia",
+    "language": "it"
+  },
+  {
+    "word": "dife",
+    "language": "it"
+  },
+  {
+    "word": "bacifa",
+    "language": "it"
+  },
+  {
+    "word": "rofabi",
+    "language": "it"
+  },
+  {
+    "word": "cialu",
+    "language": "it"
+  },
+  {
+    "word": "ttogio",
+    "language": "it"
+  },
+  {
+    "word": "fecia",
+    "language": "it"
+  },
+  {
+    "word": "dilo",
+    "language": "it"
+  },
+  {
+    "word": "doci",
+    "language": "it"
+  },
+  {
+    "word": "dafi",
+    "language": "it"
+  },
+  {
+    "word": "rafa",
+    "language": "it"
+  },
+  {
+    "word": "bitta",
+    "language": "it"
+  },
+  {
+    "word": "rraculo",
+    "language": "it"
+  },
+  {
+    "word": "fada",
+    "language": "it"
+  },
+  {
+    "word": "calinole",
+    "language": "it"
+  },
+  {
+    "word": "boli",
+    "language": "it"
+  },
+  {
+    "word": "sioce",
+    "language": "it"
+  },
+  {
+    "word": "ttoli",
+    "language": "it"
+  },
+  {
+    "word": "dibelu",
+    "language": "it"
+  },
+  {
+    "word": "laru",
+    "language": "it"
+  },
+  {
+    "word": "rratto",
+    "language": "it"
+  },
+  {
+    "word": "bugio",
+    "language": "it"
+  },
+  {
+    "word": "rofo",
+    "language": "it"
+  },
+  {
+    "word": "siolo",
+    "language": "it"
+  },
+  {
+    "word": "bagialu",
+    "language": "it"
+  },
+  {
+    "word": "belino",
+    "language": "it"
+  },
+  {
+    "word": "linofa",
+    "language": "it"
+  },
+  {
+    "word": "busio",
+    "language": "it"
+  },
+  {
+    "word": "digiocio",
+    "language": "it"
+  },
+  {
+    "word": "linofo",
+    "language": "it"
+  },
+  {
+    "word": "cegio",
+    "language": "it"
+  },
+  {
+    "word": "bidi",
+    "language": "it"
+  },
+  {
+    "word": "ciogiolino",
+    "language": "it"
+  },
+  {
+    "word": "bolo",
+    "language": "it"
+  },
+  {
+    "word": "rrabu",
+    "language": "it"
+  },
+  {
+    "word": "docio",
+    "language": "it"
+  },
+  {
+    "word": "ttore",
+    "language": "it"
+  },
+  {
+    "word": "bolino",
+    "language": "it"
+  },
+  {
+    "word": "giobi",
+    "language": "it"
+  },
+  {
+    "word": "fubu",
+    "language": "it"
+  },
+  {
+    "word": "gioce",
+    "language": "it"
+  },
+  {
+    "word": "dusio",
+    "language": "it"
+  },
+  {
+    "word": "didigio",
+    "language": "it"
+  },
+  {
+    "word": "celloli",
+    "language": "it"
+  },
+  {
+    "word": "riceda",
+    "language": "it"
+  },
+  {
+    "word": "ttora",
+    "language": "it"
+  },
+  {
+    "word": "lilatto",
+    "language": "it"
+  },
+  {
+    "word": "larrafa",
+    "language": "it"
+  },
+  {
+    "word": "lutto",
+    "language": "it"
+  },
+  {
+    "word": "loro",
+    "language": "it"
+  },
+  {
+    "word": "rababi",
+    "language": "it"
+  },
+  {
+    "word": "rrabe",
+    "language": "it"
+  },
+  {
+    "word": "licuco",
+    "language": "it"
+  },
+  {
+    "word": "lotta",
+    "language": "it"
+  },
+  {
+    "word": "callo",
+    "language": "it"
+  },
+  {
+    "word": "llodobu",
+    "language": "it"
+  },
+  {
+    "word": "ciade",
+    "language": "it"
+  },
+  {
+    "word": "llocerra",
+    "language": "it"
+  },
+  {
+    "word": "cabole",
+    "language": "it"
+  },
+  {
+    "word": "rire",
+    "language": "it"
+  },
+  {
+    "word": "durra",
+    "language": "it"
+  },
+  {
+    "word": "cubo",
+    "language": "it"
+  },
+  {
+    "word": "rorrallo",
+    "language": "it"
+  },
+  {
+    "word": "racu",
+    "language": "it"
+  },
+  {
+    "word": "llobotto",
+    "language": "it"
+  },
+  {
+    "word": "fecara",
+    "language": "it"
+  },
+  {
+    "word": "cococia",
+    "language": "it"
+  },
+  {
+    "word": "ciora",
+    "language": "it"
+  },
+  {
+    "word": "ttolino",
+    "language": "it"
+  },
+  {
+    "word": "fabu",
+    "language": "it"
+  },
+  {
+    "word": "lolidi",
+    "language": "it"
+  },
+  {
+    "word": "lirra",
+    "language": "it"
+  },
+  {
+    "word": "linoro",
+    "language": "it"
+  },
+  {
+    "word": "caci",
+    "language": "it"
+  },
+  {
+    "word": "foba",
+    "language": "it"
+  },
+  {
+    "word": "ciabele",
+    "language": "it"
+  },
+  {
+    "word": "siodo",
+    "language": "it"
+  },
+  {
+    "word": "siogio",
+    "language": "it"
+  },
+  {
+    "word": "ttocia",
+    "language": "it"
+  },
+  {
+    "word": "feda",
+    "language": "it"
+  },
+  {
+    "word": "fodi",
+    "language": "it"
+  },
+  {
+    "word": "boru",
+    "language": "it"
+  },
+  {
+    "word": "loce",
+    "language": "it"
+  },
+  {
+    "word": "lugia",
+    "language": "it"
+  },
+  {
+    "word": "lacio",
+    "language": "it"
+  },
+  {
+    "word": "ttobebi",
+    "language": "it"
+  },
+  {
+    "word": "giofu",
+    "language": "it"
+  },
+  {
+    "word": "ttofi",
+    "language": "it"
+  },
+  {
+    "word": "cule",
+    "language": "it"
+  },
+  {
+    "word": "cocalu",
+    "language": "it"
+  },
+  {
+    "word": "refa",
+    "language": "it"
+  },
+  {
+    "word": "rifu",
+    "language": "it"
+  },
+  {
+    "word": "ricu",
+    "language": "it"
+  },
+  {
+    "word": "labu",
+    "language": "it"
+  },
+  {
+    "word": "refuro",
+    "language": "it"
+  },
+  {
+    "word": "linolino",
+    "language": "it"
+  },
+  {
+    "word": "rrallo",
+    "language": "it"
+  },
+  {
+    "word": "ciaco",
+    "language": "it"
+  },
+  {
+    "word": "lodelu",
+    "language": "it"
+  },
+  {
+    "word": "ciacoda",
+    "language": "it"
+  },
+  {
+    "word": "bafire",
+    "language": "it"
+  },
+  {
+    "word": "larufa",
+    "language": "it"
+  },
+  {
+    "word": "rabirra",
+    "language": "it"
+  },
+  {
+    "word": "laralino",
+    "language": "it"
+  },
+  {
+    "word": "rubifa",
+    "language": "it"
+  },
+  {
+    "word": "bittolu",
+    "language": "it"
+  },
+  {
+    "word": "rafufo",
+    "language": "it"
+  },
+  {
+    "word": "darifo",
+    "language": "it"
+  },
+  {
+    "word": "giocu",
+    "language": "it"
+  },
+  {
+    "word": "rocagia",
+    "language": "it"
+  },
+  {
+    "word": "detta",
+    "language": "it"
+  },
+  {
+    "word": "rare",
+    "language": "it"
+  },
+  {
+    "word": "robe",
+    "language": "it"
+  },
+  {
+    "word": "rutta",
+    "language": "it"
+  },
+  {
+    "word": "locagio",
+    "language": "it"
+  },
+  {
+    "word": "gialinoda",
+    "language": "it"
+  },
+  {
+    "word": "ttolubi",
+    "language": "it"
+  },
+  {
+    "word": "lello",
+    "language": "it"
+  },
+  {
+    "word": "dacu",
+    "language": "it"
+  },
+  {
+    "word": "bore",
+    "language": "it"
+  },
+  {
+    "word": "diba",
+    "language": "it"
+  },
+  {
+    "word": "baru",
+    "language": "it"
+  },
+  {
+    "word": "ciosioba",
+    "language": "it"
+  },
+  {
+    "word": "fadotta",
+    "language": "it"
+  },
+  {
+    "word": "rurero",
+    "language": "it"
+  },
+  {
+    "word": "rrarra",
+    "language": "it"
+  },
+  {
+    "word": "fatto",
+    "language": "it"
+  },
+  {
+    "word": "cubi",
+    "language": "it"
+  },
+  {
+    "word": "bica",
+    "language": "it"
+  },
+  {
+    "word": "buritto",
+    "language": "it"
+  },
+  {
+    "word": "focia",
+    "language": "it"
+  },
+  {
+    "word": "giore",
+    "language": "it"
+  },
+  {
+    "word": "dolino",
+    "language": "it"
+  },
+  {
+    "word": "ciarra",
+    "language": "it"
+  },
+  {
+    "word": "rirra",
+    "language": "it"
+  },
+  {
+    "word": "fegio",
+    "language": "it"
+  },
+  {
+    "word": "colino",
+    "language": "it"
+  },
+  {
+    "word": "giociocio",
+    "language": "it"
+  },
+  {
+    "word": "linodu",
+    "language": "it"
+  },
+  {
+    "word": "beru",
+    "language": "it"
+  },
+  {
+    "word": "rebile",
+    "language": "it"
+  },
+  {
+    "word": "ttodo",
+    "language": "it"
+  },
+  {
+    "word": "giatto",
+    "language": "it"
+  },
+  {
+    "word": "baci",
+    "language": "it"
+  },
+  {
+    "word": "lera",
+    "language": "it"
+  },
+  {
+    "word": "lecia",
+    "language": "it"
+  },
+  {
+    "word": "bicocia",
+    "language": "it"
+  },
+  {
+    "word": "ttosio",
+    "language": "it"
+  },
+  {
+    "word": "libu",
+    "language": "it"
+  },
+  {
+    "word": "fibe",
+    "language": "it"
+  },
+  {
+    "word": "lusio",
+    "language": "it"
+  },
+  {
+    "word": "derraci",
+    "language": "it"
+  },
+  {
+    "word": "labi",
+    "language": "it"
+  },
+  {
+    "word": "reca",
+    "language": "it"
+  },
+  {
+    "word": "faloro",
+    "language": "it"
+  },
+  {
+    "word": "dogio",
+    "language": "it"
+  },
+  {
+    "word": "rogia",
+    "language": "it"
+  },
+  {
+    "word": "ciagia",
+    "language": "it"
+  },
+  {
+    "word": "dile",
+    "language": "it"
+  },
+  {
+    "word": "giofula",
+    "language": "it"
+  },
+  {
+    "word": "dobi",
+    "language": "it"
+  },
+  {
+    "word": "chien",
+    "language": "fr"
+  },
+  {
+    "word": "fenêtre",
+    "language": "fr"
+  },
+  {
+    "word": "amitié",
+    "language": "fr"
+  },
+  {
+    "word": "arbre",
+    "language": "fr"
+  },
+  {
+    "word": "rivière",
+    "language": "fr"
+  },
+  {
+    "word": "montagne",
+    "language": "fr"
+  },
+  {
+    "word": "océan",
+    "language": "fr"
+  },
+  {
+    "word": "ciel",
+    "language": "fr"
+  },
+  {
+    "word": "pain",
+    "language": "fr"
+  },
+  {
+    "word": "école",
+    "language": "fr"
+  },
+  {
+    "word": "ville",
+    "language": "fr"
+  },
+  {
+    "word": "route",
+    "language": "fr"
+  },
+  {
+    "word": "voiture",
+    "language": "fr"
+  },
+  {
+    "word": "avion",
+    "language": "fr"
+  },
+  {
+    "word": "ordinateur",
+    "language": "fr"
+  },
+  {
+    "word": "téléphone",
+    "language": "fr"
+  },
+  {
+    "word": "musique",
+    "language": "fr"
+  },
+  {
+    "word": "ami",
+    "language": "fr"
+  },
+  {
+    "word": "famille",
+    "language": "fr"
+  },
+  {
+    "word": "jardin",
+    "language": "fr"
+  },
+  {
+    "word": "fleur",
+    "language": "fr"
+  },
+  {
+    "word": "soleil",
+    "language": "fr"
+  },
+  {
+    "word": "étoile",
+    "language": "fr"
+  },
+  {
+    "word": "nuage",
+    "language": "fr"
+  },
+  {
+    "word": "pluie",
+    "language": "fr"
+  },
+  {
+    "word": "neige",
+    "language": "fr"
+  },
+  {
+    "word": "vent",
+    "language": "fr"
+  },
+  {
+    "word": "feu",
+    "language": "fr"
+  },
+  {
+    "word": "terre",
+    "language": "fr"
+  },
+  {
+    "word": "eau",
+    "language": "fr"
+  },
+  {
+    "word": "temps",
+    "language": "fr"
+  },
+  {
+    "word": "jour",
+    "language": "fr"
+  },
+  {
+    "word": "nuit",
+    "language": "fr"
+  },
+  {
+    "word": "rêve",
+    "language": "fr"
+  },
+  {
+    "word": "travail",
+    "language": "fr"
+  },
+  {
+    "word": "loisir",
+    "language": "fr"
+  },
+  {
+    "word": "clavier",
+    "language": "fr"
+  },
+  {
+    "word": "ordinateur portable",
+    "language": "fr"
+  },
+  {
+    "word": "souris",
+    "language": "fr"
+  },
+  {
+    "word": "bouteille",
+    "language": "fr"
+  },
+  {
+    "word": "thé",
+    "language": "fr"
+  },
+  {
+    "word": "sucre",
+    "language": "fr"
+  },
+  {
+    "word": "sel",
+    "language": "fr"
+  },
+  {
+    "word": "poivre",
+    "language": "fr"
+  },
+  {
+    "word": "fromage",
+    "language": "fr"
+  },
+  {
+    "word": "beurre",
+    "language": "fr"
+  },
+  {
+    "word": "lait",
+    "language": "fr"
+  },
+  {
+    "word": "œuf",
+    "language": "fr"
+  },
+  {
+    "word": "poulet",
+    "language": "fr"
+  },
+  {
+    "word": "bœuf",
+    "language": "fr"
+  },
+  {
+    "word": "poisson",
+    "language": "fr"
+  },
+  {
+    "word": "bicyclette",
+    "language": "fr"
+  },
+  {
+    "word": "forêt",
+    "language": "fr"
+  },
+  {
+    "word": "désert",
+    "language": "fr"
+  },
+  {
+    "word": "île",
+    "language": "fr"
+  },
+  {
+    "word": "pont",
+    "language": "fr"
+  },
+  {
+    "word": "rue",
+    "language": "fr"
+  },
+  {
+    "word": "marché",
+    "language": "fr"
+  },
+  {
+    "word": "place",
+    "language": "fr"
+  },
+  {
+    "word": "bibliothèque",
+    "language": "fr"
+  },
+  {
+    "word": "musée",
+    "language": "fr"
+  },
+  {
+    "word": "hôpital",
+    "language": "fr"
+  },
+  {
+    "word": "gare",
+    "language": "fr"
+  },
+  {
+    "word": "aéroport",
+    "language": "fr"
+  },
+  {
+    "word": "port",
+    "language": "fr"
+  },
+  {
+    "word": "parc",
+    "language": "fr"
+  },
+  {
+    "word": "château",
+    "language": "fr"
+  },
+  {
+    "word": "tour",
+    "language": "fr"
+  },
+  {
+    "word": "église",
+    "language": "fr"
+  },
+  {
+    "word": "plage",
+    "language": "fr"
+  },
+  {
+    "word": "côte",
+    "language": "fr"
+  },
+  {
+    "word": "vallée",
+    "language": "fr"
+  },
+  {
+    "word": "colline",
+    "language": "fr"
+  },
+  {
+    "word": "pierre",
+    "language": "fr"
+  },
+  {
+    "word": "bois",
+    "language": "fr"
+  },
+  {
+    "word": "métal",
+    "language": "fr"
+  },
+  {
+    "word": "verre",
+    "language": "fr"
+  },
+  {
+    "word": "papier",
+    "language": "fr"
+  },
+  {
+    "word": "lettre",
+    "language": "fr"
+  },
+  {
+    "word": "chapitre",
+    "language": "fr"
+  },
+  {
+    "word": "histoire",
+    "language": "fr"
+  },
+  {
+    "word": "poème",
+    "language": "fr"
+  },
+  {
+    "word": "chanson",
+    "language": "fr"
+  },
+  {
+    "word": "voix",
+    "language": "fr"
+  },
+  {
+    "word": "langue",
+    "language": "fr"
+  },
+  {
+    "word": "mot",
+    "language": "fr"
+  },
+  {
+    "word": "phrase",
+    "language": "fr"
+  },
+  {
+    "word": "orateur",
+    "language": "fr"
+  },
+  {
+    "word": "écrivain",
+    "language": "fr"
+  },
+  {
+    "word": "lecteur",
+    "language": "fr"
+  },
+  {
+    "word": "professeur",
+    "language": "fr"
+  },
+  {
+    "word": "élève",
+    "language": "fr"
+  },
+  {
+    "word": "médecin",
+    "language": "fr"
+  },
+  {
+    "word": "infirmier",
+    "language": "fr"
+  },
+  {
+    "word": "ingénieur",
+    "language": "fr"
+  },
+  {
+    "word": "développeur",
+    "language": "fr"
+  },
+  {
+    "word": "artiste",
+    "language": "fr"
+  },
+  {
+    "word": "peintre",
+    "language": "fr"
+  },
+  {
+    "word": "conducteur",
+    "language": "fr"
+  },
+  {
+    "word": "pilote",
+    "language": "fr"
+  },
+  {
+    "word": "marin",
+    "language": "fr"
+  },
+  {
+    "word": "fermier",
+    "language": "fr"
+  },
+  {
+    "word": "boulanger",
+    "language": "fr"
+  },
+  {
+    "word": "boucher",
+    "language": "fr"
+  },
+  {
+    "word": "serveur",
+    "language": "fr"
+  },
+  {
+    "word": "acteur",
+    "language": "fr"
+  },
+  {
+    "word": "chanteur",
+    "language": "fr"
+  },
+  {
+    "word": "danseur",
+    "language": "fr"
+  },
+  {
+    "word": "athlète",
+    "language": "fr"
+  },
+  {
+    "word": "balle",
+    "language": "fr"
+  },
+  {
+    "word": "jeu",
+    "language": "fr"
+  },
+  {
+    "word": "équipe",
+    "language": "fr"
+  },
+  {
+    "word": "but",
+    "language": "fr"
+  },
+  {
+    "word": "terrain",
+    "language": "fr"
+  },
+  {
+    "word": "cour",
+    "language": "fr"
+  },
+  {
+    "word": "piste",
+    "language": "fr"
+  },
+  {
+    "word": "gymnase",
+    "language": "fr"
+  },
+  {
+    "word": "stade",
+    "language": "fr"
+  },
+  {
+    "word": "billet",
+    "language": "fr"
+  },
+  {
+    "word": "banc",
+    "language": "fr"
+  },
+  {
+    "word": "arbitre",
+    "language": "fr"
+  },
+  {
+    "word": "entraîneur",
+    "language": "fr"
+  },
+  {
+    "word": "entraînement",
+    "language": "fr"
+  },
+  {
+    "word": "victoire",
+    "language": "fr"
+  },
+  {
+    "word": "défaite",
+    "language": "fr"
+  },
+  {
+    "word": "trophée",
+    "language": "fr"
+  },
+  {
+    "word": "écran",
+    "language": "fr"
+  },
+  {
+    "word": "imprimante",
+    "language": "fr"
+  },
+  {
+    "word": "câble",
+    "language": "fr"
+  },
+  {
+    "word": "chargeur",
+    "language": "fr"
+  },
+  {
+    "word": "batterie",
+    "language": "fr"
+  },
+  {
+    "word": "routeur",
+    "language": "fr"
+  },
+  {
+    "word": "réseau",
+    "language": "fr"
+  },
+  {
+    "word": "caméra",
+    "language": "fr"
+  },
+  {
+    "word": "objectif",
+    "language": "fr"
+  },
+  {
+    "word": "trépied",
+    "language": "fr"
+  },
+  {
+    "word": "filtre",
+    "language": "fr"
+  },
+  {
+    "word": "galerie",
+    "language": "fr"
+  },
+  {
+    "word": "revue",
+    "language": "fr"
+  },
+  {
+    "word": "journal",
+    "language": "fr"
+  },
+  {
+    "word": "éditeur",
+    "language": "fr"
+  },
+  {
+    "word": "photographie",
+    "language": "fr"
+  },
+  {
+    "word": "théâtre",
+    "language": "fr"
+  },
+  {
+    "word": "luenneci",
+    "language": "fr"
+  },
+  {
+    "word": "fubi",
+    "language": "fr"
+  },
+  {
+    "word": "leru",
+    "language": "fr"
+  },
+  {
+    "word": "ceenne",
+    "language": "fr"
+  },
+  {
+    "word": "beoir",
+    "language": "fr"
+  },
+  {
+    "word": "ettela",
+    "language": "fr"
+  },
+  {
+    "word": "cificu",
+    "language": "fr"
+  },
+  {
+    "word": "ionille",
+    "language": "fr"
+  },
+  {
+    "word": "doette",
+    "language": "fr"
+  },
+  {
+    "word": "illela",
+    "language": "fr"
+  },
+  {
+    "word": "ionle",
+    "language": "fr"
+  },
+  {
+    "word": "bocobe",
+    "language": "fr"
+  },
+  {
+    "word": "bocelu",
+    "language": "fr"
+  },
+  {
+    "word": "deiereur",
+    "language": "fr"
+  },
+  {
+    "word": "ionlifu",
+    "language": "fr"
+  },
+  {
+    "word": "diette",
+    "language": "fr"
+  },
+  {
+    "word": "ruoir",
+    "language": "fr"
+  },
+  {
+    "word": "caru",
+    "language": "fr"
+  },
+  {
+    "word": "eaududu",
+    "language": "fr"
+  },
+  {
+    "word": "ionfe",
+    "language": "fr"
+  },
+  {
+    "word": "bebueau",
+    "language": "fr"
+  },
+  {
+    "word": "lieau",
+    "language": "fr"
+  },
+  {
+    "word": "dafoli",
+    "language": "fr"
+  },
+  {
+    "word": "aince",
+    "language": "fr"
+  },
+  {
+    "word": "celaille",
+    "language": "fr"
+  },
+  {
+    "word": "fuette",
+    "language": "fr"
+  },
+  {
+    "word": "raeurre",
+    "language": "fr"
+  },
+  {
+    "word": "ionfa",
+    "language": "fr"
+  },
+  {
+    "word": "eaulu",
+    "language": "fr"
+  },
+  {
+    "word": "rioirle",
+    "language": "fr"
+  },
+  {
+    "word": "cieurier",
+    "language": "fr"
+  },
+  {
+    "word": "laillece",
+    "language": "fr"
+  },
+  {
+    "word": "defura",
+    "language": "fr"
+  },
+  {
+    "word": "ierce",
+    "language": "fr"
+  },
+  {
+    "word": "laoinbo",
+    "language": "fr"
+  },
+  {
+    "word": "cucu",
+    "language": "fr"
+  },
+  {
+    "word": "ettefolu",
+    "language": "fr"
+  },
+  {
+    "word": "didola",
+    "language": "fr"
+  },
+  {
+    "word": "oirfu",
+    "language": "fr"
+  },
+  {
+    "word": "licaeur",
+    "language": "fr"
+  },
+  {
+    "word": "ionain",
+    "language": "fr"
+  },
+  {
+    "word": "cofobo",
+    "language": "fr"
+  },
+  {
+    "word": "illebo",
+    "language": "fr"
+  },
+  {
+    "word": "illeli",
+    "language": "fr"
+  },
+  {
+    "word": "fobe",
+    "language": "fr"
+  },
+  {
+    "word": "rieur",
+    "language": "fr"
+  },
+  {
+    "word": "lalura",
+    "language": "fr"
+  },
+  {
+    "word": "riettedo",
+    "language": "fr"
+  },
+  {
+    "word": "eauco",
+    "language": "fr"
+  },
+  {
+    "word": "illelu",
+    "language": "fr"
+  },
+  {
+    "word": "recu",
+    "language": "fr"
+  },
+  {
+    "word": "coco",
+    "language": "fr"
+  },
+  {
+    "word": "oinri",
+    "language": "fr"
+  },
+  {
+    "word": "caco",
+    "language": "fr"
+  },
+  {
+    "word": "ruierri",
+    "language": "fr"
+  },
+  {
+    "word": "ruain",
+    "language": "fr"
+  },
+  {
+    "word": "illerolu",
+    "language": "fr"
+  },
+  {
+    "word": "dude",
+    "language": "fr"
+  },
+  {
+    "word": "ierbaoir",
+    "language": "fr"
+  },
+  {
+    "word": "faainfi",
+    "language": "fr"
+  },
+  {
+    "word": "etteoirlo",
+    "language": "fr"
+  },
+  {
+    "word": "bioir",
+    "language": "fr"
+  },
+  {
+    "word": "locieur",
+    "language": "fr"
+  },
+  {
+    "word": "cacuenne",
+    "language": "fr"
+  },
+  {
+    "word": "ruenne",
+    "language": "fr"
+  },
+  {
+    "word": "enneion",
+    "language": "fr"
+  },
+  {
+    "word": "faeau",
+    "language": "fr"
+  },
+  {
+    "word": "etteeur",
+    "language": "fr"
+  },
+  {
+    "word": "ionbo",
+    "language": "fr"
+  },
+  {
+    "word": "etteba",
+    "language": "fr"
+  },
+  {
+    "word": "ruaineau",
+    "language": "fr"
+  },
+  {
+    "word": "reli",
+    "language": "fr"
+  },
+  {
+    "word": "foda",
+    "language": "fr"
+  },
+  {
+    "word": "ierfu",
+    "language": "fr"
+  },
+  {
+    "word": "boeau",
+    "language": "fr"
+  },
+  {
+    "word": "oirbo",
+    "language": "fr"
+  },
+  {
+    "word": "ionbe",
+    "language": "fr"
+  },
+  {
+    "word": "oinca",
+    "language": "fr"
+  },
+  {
+    "word": "ainbu",
+    "language": "fr"
+  },
+  {
+    "word": "feco",
+    "language": "fr"
+  },
+  {
+    "word": "ciier",
+    "language": "fr"
+  },
+  {
+    "word": "eurcu",
+    "language": "fr"
+  },
+  {
+    "word": "lodefe",
+    "language": "fr"
+  },
+  {
+    "word": "oinde",
+    "language": "fr"
+  },
+  {
+    "word": "iercu",
+    "language": "fr"
+  },
+  {
+    "word": "relufa",
+    "language": "fr"
+  },
+  {
+    "word": "dadooir",
+    "language": "fr"
+  },
+  {
+    "word": "boda",
+    "language": "fr"
+  },
+  {
+    "word": "raeaufu",
+    "language": "fr"
+  },
+  {
+    "word": "ettedulu",
+    "language": "fr"
+  },
+  {
+    "word": "eaufecu",
+    "language": "fr"
+  },
+  {
+    "word": "baforo",
+    "language": "fr"
+  },
+  {
+    "word": "laennebi",
+    "language": "fr"
+  },
+  {
+    "word": "etteli",
+    "language": "fr"
+  },
+  {
+    "word": "ionfile",
+    "language": "fr"
+  },
+  {
+    "word": "eurra",
+    "language": "fr"
+  },
+  {
+    "word": "faeurdi",
+    "language": "fr"
+  },
+  {
+    "word": "babu",
+    "language": "fr"
+  },
+  {
+    "word": "boier",
+    "language": "fr"
+  },
+  {
+    "word": "ierci",
+    "language": "fr"
+  },
+  {
+    "word": "caier",
+    "language": "fr"
+  },
+  {
+    "word": "luoir",
+    "language": "fr"
+  },
+  {
+    "word": "foru",
+    "language": "fr"
+  },
+  {
+    "word": "rufi",
+    "language": "fr"
+  },
+  {
+    "word": "lafeda",
+    "language": "fr"
+  },
+  {
+    "word": "fibo",
+    "language": "fr"
+  },
+  {
+    "word": "lulebo",
+    "language": "fr"
+  },
+  {
+    "word": "buoindi",
+    "language": "fr"
+  },
+  {
+    "word": "deoince",
+    "language": "fr"
+  },
+  {
+    "word": "etteri",
+    "language": "fr"
+  },
+  {
+    "word": "ionce",
+    "language": "fr"
+  },
+  {
+    "word": "fecebi",
+    "language": "fr"
+  },
+  {
+    "word": "buoir",
+    "language": "fr"
+  },
+  {
+    "word": "cubabi",
+    "language": "fr"
+  },
+  {
+    "word": "ficule",
+    "language": "fr"
+  },
+  {
+    "word": "oirbaain",
+    "language": "fr"
+  },
+  {
+    "word": "eaurira",
+    "language": "fr"
+  },
+  {
+    "word": "ettedu",
+    "language": "fr"
+  },
+  {
+    "word": "lueau",
+    "language": "fr"
+  },
+  {
+    "word": "oirette",
+    "language": "fr"
+  },
+  {
+    "word": "lefu",
+    "language": "fr"
+  },
+  {
+    "word": "bocalo",
+    "language": "fr"
+  },
+  {
+    "word": "dide",
+    "language": "fr"
+  },
+  {
+    "word": "ludi",
+    "language": "fr"
+  },
+  {
+    "word": "dicobi",
+    "language": "fr"
+  },
+  {
+    "word": "beeur",
+    "language": "fr"
+  },
+  {
+    "word": "oinlu",
+    "language": "fr"
+  },
+  {
+    "word": "ettefu",
+    "language": "fr"
+  },
+  {
+    "word": "etterobe",
+    "language": "fr"
+  },
+  {
+    "word": "lebo",
+    "language": "fr"
+  },
+  {
+    "word": "doenne",
+    "language": "fr"
+  },
+  {
+    "word": "ettecueur",
+    "language": "fr"
+  },
+  {
+    "word": "oinbe",
+    "language": "fr"
+  },
+  {
+    "word": "ionbifa",
+    "language": "fr"
+  },
+  {
+    "word": "bade",
+    "language": "fr"
+  },
+  {
+    "word": "iondaeur",
+    "language": "fr"
+  },
+  {
+    "word": "ceci",
+    "language": "fr"
+  },
+  {
+    "word": "ieriondu",
+    "language": "fr"
+  },
+  {
+    "word": "diri",
+    "language": "fr"
+  },
+  {
+    "word": "lado",
+    "language": "fr"
+  },
+  {
+    "word": "eurde",
+    "language": "fr"
+  },
+  {
+    "word": "buci",
+    "language": "fr"
+  },
+  {
+    "word": "loille",
+    "language": "fr"
+  },
+  {
+    "word": "dabeoin",
+    "language": "fr"
+  },
+  {
+    "word": "caeur",
+    "language": "fr"
+  },
+  {
+    "word": "reeau",
+    "language": "fr"
+  },
+  {
+    "word": "ennero",
+    "language": "fr"
+  },
+  {
+    "word": "fadeion",
+    "language": "fr"
+  },
+  {
+    "word": "ierde",
+    "language": "fr"
+  },
+  {
+    "word": "ioncafu",
+    "language": "fr"
+  },
+  {
+    "word": "reba",
+    "language": "fr"
+  },
+  {
+    "word": "ionlo",
+    "language": "fr"
+  },
+  {
+    "word": "rudo",
+    "language": "fr"
+  },
+  {
+    "word": "bodi",
+    "language": "fr"
+  },
+  {
+    "word": "cueau",
+    "language": "fr"
+  },
+  {
+    "word": "dedabi",
+    "language": "fr"
+  },
+  {
+    "word": "lofo",
+    "language": "fr"
+  },
+  {
+    "word": "rife",
+    "language": "fr"
+  },
+  {
+    "word": "ionru",
+    "language": "fr"
+  },
+  {
+    "word": "cebo",
+    "language": "fr"
+  },
+  {
+    "word": "dabe",
+    "language": "fr"
+  },
+  {
+    "word": "aincibu",
+    "language": "fr"
+  },
+  {
+    "word": "roeur",
+    "language": "fr"
+  },
+  {
+    "word": "duce",
+    "language": "fr"
+  },
+  {
+    "word": "dubueau",
+    "language": "fr"
+  },
+  {
+    "word": "boricu",
+    "language": "fr"
+  },
+  {
+    "word": "rudi",
+    "language": "fr"
+  },
+  {
+    "word": "ruru",
+    "language": "fr"
+  },
+  {
+    "word": "daledu",
+    "language": "fr"
+  },
+  {
+    "word": "ierda",
+    "language": "fr"
+  },
+  {
+    "word": "oirille",
+    "language": "fr"
+  },
+  {
+    "word": "care",
+    "language": "fr"
+  },
+  {
+    "word": "doeureau",
+    "language": "fr"
+  },
+  {
+    "word": "fibari",
+    "language": "fr"
+  },
+  {
+    "word": "fala",
+    "language": "fr"
+  },
+  {
+    "word": "eurdueur",
+    "language": "fr"
+  },
+  {
+    "word": "oirba",
+    "language": "fr"
+  },
+  {
+    "word": "bibieau",
+    "language": "fr"
+  },
+  {
+    "word": "rienne",
+    "language": "fr"
+  },
+  {
+    "word": "eaucero",
+    "language": "fr"
+  },
+  {
+    "word": "facaille",
+    "language": "fr"
+  },
+  {
+    "word": "redo",
+    "language": "fr"
+  },
+  {
+    "word": "fudaru",
+    "language": "fr"
+  },
+  {
+    "word": "ruba",
+    "language": "fr"
+  },
+  {
+    "word": "fori",
+    "language": "fr"
+  },
+  {
+    "word": "ionette",
+    "language": "fr"
+  },
+  {
+    "word": "caion",
+    "language": "fr"
+  },
+  {
+    "word": "boain",
+    "language": "fr"
+  },
+  {
+    "word": "loruion",
+    "language": "fr"
+  },
+  {
+    "word": "illebu",
+    "language": "fr"
+  },
+  {
+    "word": "etteci",
+    "language": "fr"
+  },
+  {
+    "word": "eurdodu",
+    "language": "fr"
+  },
+  {
+    "word": "ainenneci",
+    "language": "fr"
+  },
+  {
+    "word": "etteettefo",
+    "language": "fr"
+  },
+  {
+    "word": "ionlobu",
+    "language": "fr"
+  },
+  {
+    "word": "buce",
+    "language": "fr"
+  },
+  {
+    "word": "oincu",
+    "language": "fr"
+  },
+  {
+    "word": "ennebe",
+    "language": "fr"
+  },
+  {
+    "word": "reette",
+    "language": "fr"
+  },
+  {
+    "word": "eauli",
+    "language": "fr"
+  },
+  {
+    "word": "robefo",
+    "language": "fr"
+  },
+  {
+    "word": "ennele",
+    "language": "fr"
+  },
+  {
+    "word": "eurlela",
+    "language": "fr"
+  },
+  {
+    "word": "eurenneille",
+    "language": "fr"
+  },
+  {
+    "word": "rufuoir",
+    "language": "fr"
+  },
+  {
+    "word": "dueau",
+    "language": "fr"
+  },
+  {
+    "word": "fobo",
+    "language": "fr"
+  },
+  {
+    "word": "daionda",
+    "language": "fr"
+  },
+  {
+    "word": "dede",
+    "language": "fr"
+  },
+  {
+    "word": "lali",
+    "language": "fr"
+  },
+  {
+    "word": "curula",
+    "language": "fr"
+  },
+  {
+    "word": "baette",
+    "language": "fr"
+  },
+  {
+    "word": "foeau",
+    "language": "fr"
+  },
+  {
+    "word": "oircu",
+    "language": "fr"
+  },
+  {
+    "word": "lecieau",
+    "language": "fr"
+  },
+  {
+    "word": "coille",
+    "language": "fr"
+  },
+  {
+    "word": "fube",
+    "language": "fr"
+  },
+  {
+    "word": "ionduro",
+    "language": "fr"
+  },
+  {
+    "word": "ierdi",
+    "language": "fr"
+  },
+  {
+    "word": "caette",
+    "language": "fr"
+  },
+  {
+    "word": "caainra",
+    "language": "fr"
+  },
+  {
+    "word": "oinla",
+    "language": "fr"
+  },
+  {
+    "word": "rilo",
+    "language": "fr"
+  },
+  {
+    "word": "lobafo",
+    "language": "fr"
+  },
+  {
+    "word": "illecado",
+    "language": "fr"
+  },
+  {
+    "word": "rerofo",
+    "language": "fr"
+  },
+  {
+    "word": "eurier",
+    "language": "fr"
+  },
+  {
+    "word": "cudo",
+    "language": "fr"
+  },
+  {
+    "word": "eauenne",
+    "language": "fr"
+  },
+  {
+    "word": "bueur",
+    "language": "fr"
+  },
+  {
+    "word": "cabare",
+    "language": "fr"
+  },
+  {
+    "word": "oircodi",
+    "language": "fr"
+  },
+  {
+    "word": "lufo",
+    "language": "fr"
+  },
+  {
+    "word": "bifueur",
+    "language": "fr"
+  },
+  {
+    "word": "oinille",
+    "language": "fr"
+  },
+  {
+    "word": "dubeba",
+    "language": "fr"
+  },
+  {
+    "word": "fefu",
+    "language": "fr"
+  },
+  {
+    "word": "cifore",
+    "language": "fr"
+  },
+  {
+    "word": "oinfa",
+    "language": "fr"
+  },
+  {
+    "word": "buierlo",
+    "language": "fr"
+  },
+  {
+    "word": "oirrife",
+    "language": "fr"
+  },
+  {
+    "word": "ciloain",
+    "language": "fr"
+  },
+  {
+    "word": "cula",
+    "language": "fr"
+  },
+  {
+    "word": "colida",
+    "language": "fr"
+  },
+  {
+    "word": "filo",
+    "language": "fr"
+  },
+  {
+    "word": "libofo",
+    "language": "fr"
+  },
+  {
+    "word": "ennebu",
+    "language": "fr"
+  },
+  {
+    "word": "fufi",
+    "language": "fr"
+  },
+  {
+    "word": "ceette",
+    "language": "fr"
+  },
+  {
+    "word": "cuba",
+    "language": "fr"
+  },
+  {
+    "word": "ennefo",
+    "language": "fr"
+  },
+  {
+    "word": "oinre",
+    "language": "fr"
+  },
+  {
+    "word": "dace",
+    "language": "fr"
+  },
+  {
+    "word": "cuain",
+    "language": "fr"
+  },
+  {
+    "word": "diille",
+    "language": "fr"
+  },
+  {
+    "word": "reru",
+    "language": "fr"
+  },
+  {
+    "word": "cico",
+    "language": "fr"
+  },
+  {
+    "word": "ierennele",
+    "language": "fr"
+  },
+  {
+    "word": "beeau",
+    "language": "fr"
+  },
+  {
+    "word": "bidice",
+    "language": "fr"
+  },
+  {
+    "word": "aineur",
+    "language": "fr"
+  },
+  {
+    "word": "eauci",
+    "language": "fr"
+  },
+  {
+    "word": "bibu",
+    "language": "fr"
+  },
+  {
+    "word": "bace",
+    "language": "fr"
+  },
+  {
+    "word": "ierdo",
+    "language": "fr"
+  },
+  {
+    "word": "deli",
+    "language": "fr"
+  },
+  {
+    "word": "eurli",
+    "language": "fr"
+  },
+  {
+    "word": "daain",
+    "language": "fr"
+  },
+  {
+    "word": "ainoir",
+    "language": "fr"
+  },
+  {
+    "word": "ceeur",
+    "language": "fr"
+  },
+  {
+    "word": "ennedo",
+    "language": "fr"
+  },
+  {
+    "word": "loeurde",
+    "language": "fr"
+  },
+  {
+    "word": "cedeli",
+    "language": "fr"
+  },
+  {
+    "word": "ridoain",
+    "language": "fr"
+  },
+  {
+    "word": "reci",
+    "language": "fr"
+  },
+  {
+    "word": "enneco",
+    "language": "fr"
+  },
+  {
+    "word": "lofoille",
+    "language": "fr"
+  },
+  {
+    "word": "cilufo",
+    "language": "fr"
+  },
+  {
+    "word": "ierfuro",
+    "language": "fr"
+  },
+  {
+    "word": "illere",
+    "language": "fr"
+  },
+  {
+    "word": "ridi",
+    "language": "fr"
+  },
+  {
+    "word": "eaulo",
+    "language": "fr"
+  },
+  {
+    "word": "baoin",
+    "language": "fr"
+  },
+  {
+    "word": "raro",
+    "language": "fr"
+  },
+  {
+    "word": "raeurce",
+    "language": "fr"
+  },
+  {
+    "word": "ledi",
+    "language": "fr"
+  },
+  {
+    "word": "ciduri",
+    "language": "fr"
+  },
+  {
+    "word": "fieureur",
+    "language": "fr"
+  },
+  {
+    "word": "ierraoin",
+    "language": "fr"
+  },
+  {
+    "word": "curu",
+    "language": "fr"
+  },
+  {
+    "word": "cife",
+    "language": "fr"
+  },
+  {
+    "word": "oinduco",
+    "language": "fr"
+  },
+  {
+    "word": "luier",
+    "language": "fr"
+  },
+  {
+    "word": "buenne",
+    "language": "fr"
+  },
+  {
+    "word": "rudifo",
+    "language": "fr"
+  },
+  {
+    "word": "oinainfe",
+    "language": "fr"
+  },
+  {
+    "word": "etteette",
+    "language": "fr"
+  },
+  {
+    "word": "bibide",
+    "language": "fr"
+  },
+  {
+    "word": "daoin",
+    "language": "fr"
+  },
+  {
+    "word": "cofulu",
+    "language": "fr"
+  },
+  {
+    "word": "cioiroin",
+    "language": "fr"
+  },
+  {
+    "word": "eauilleda",
+    "language": "fr"
+  },
+  {
+    "word": "rafe",
+    "language": "fr"
+  },
+  {
+    "word": "eurluion",
+    "language": "fr"
+  },
+  {
+    "word": "colo",
+    "language": "fr"
+  },
+  {
+    "word": "eurbe",
+    "language": "fr"
+  },
+  {
+    "word": "lilire",
+    "language": "fr"
+  },
+  {
+    "word": "leda",
+    "language": "fr"
+  },
+  {
+    "word": "ruri",
+    "language": "fr"
+  },
+  {
+    "word": "fibeeau",
+    "language": "fr"
+  },
+  {
+    "word": "laoirce",
+    "language": "fr"
+  },
+  {
+    "word": "cedole",
+    "language": "fr"
+  },
+  {
+    "word": "ainleda",
+    "language": "fr"
+  },
+  {
+    "word": "oinbu",
+    "language": "fr"
+  },
+  {
+    "word": "fuoir",
+    "language": "fr"
+  },
+  {
+    "word": "duionca",
+    "language": "fr"
+  },
+  {
+    "word": "eurle",
+    "language": "fr"
+  },
+  {
+    "word": "ridoli",
+    "language": "fr"
+  },
+  {
+    "word": "fuain",
+    "language": "fr"
+  },
+  {
+    "word": "riette",
+    "language": "fr"
+  },
+  {
+    "word": "dire",
+    "language": "fr"
+  },
+  {
+    "word": "feionain",
+    "language": "fr"
+  },
+  {
+    "word": "illedebe",
+    "language": "fr"
+  },
+  {
+    "word": "oiroin",
+    "language": "fr"
+  },
+  {
+    "word": "oirboenne",
+    "language": "fr"
+  },
+  {
+    "word": "fifoda",
+    "language": "fr"
+  },
+  {
+    "word": "ierfa",
+    "language": "fr"
+  },
+  {
+    "word": "facicu",
+    "language": "fr"
+  },
+  {
+    "word": "befa",
+    "language": "fr"
+  },
+  {
+    "word": "ruoin",
+    "language": "fr"
+  },
+  {
+    "word": "ribidi",
+    "language": "fr"
+  },
+  {
+    "word": "fefi",
+    "language": "fr"
+  },
+  {
+    "word": "bioin",
+    "language": "fr"
+  },
+  {
+    "word": "cioir",
+    "language": "fr"
+  },
+  {
+    "word": "enneeur",
+    "language": "fr"
+  },
+  {
+    "word": "leeur",
+    "language": "fr"
+  },
+  {
+    "word": "farido",
+    "language": "fr"
+  },
+  {
+    "word": "cede",
+    "language": "fr"
+  },
+  {
+    "word": "feeurbo",
+    "language": "fr"
+  },
+  {
+    "word": "etteloci",
+    "language": "fr"
+  },
+  {
+    "word": "faficu",
+    "language": "fr"
+  },
+  {
+    "word": "beier",
+    "language": "fr"
+  },
+  {
+    "word": "loci",
+    "language": "fr"
+  },
+  {
+    "word": "doda",
+    "language": "fr"
+  },
+  {
+    "word": "larebi",
+    "language": "fr"
+  },
+  {
+    "word": "caoin",
+    "language": "fr"
+  },
+  {
+    "word": "releri",
+    "language": "fr"
+  },
+  {
+    "word": "bara",
+    "language": "fr"
+  },
+  {
+    "word": "fula",
+    "language": "fr"
+  },
+  {
+    "word": "cida",
+    "language": "fr"
+  },
+  {
+    "word": "laroeau",
+    "language": "fr"
+  },
+  {
+    "word": "bebe",
+    "language": "fr"
+  },
+  {
+    "word": "raion",
+    "language": "fr"
+  },
+  {
+    "word": "ierfecu",
+    "language": "fr"
+  },
+  {
+    "word": "baenne",
+    "language": "fr"
+  },
+  {
+    "word": "ruoinci",
+    "language": "fr"
+  },
+  {
+    "word": "fooin",
+    "language": "fr"
+  }
+]
