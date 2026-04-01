@@ -11,7 +11,6 @@ import SwiftUI
 
 enum Language: String, Codable, CaseIterable, Identifiable {
     case english = "en"
-    case portuguese = "pt"
     case spanish = "es"
     case italian = "it"
     case french = "fr"
@@ -21,7 +20,6 @@ enum Language: String, Codable, CaseIterable, Identifiable {
     var displayName: String {
         switch self {
         case .english: return "Inglês"
-        case .portuguese: return "Português"
         case .spanish: return "Espanhol"
         case .italian: return "Italiano"
         case .french: return "Francês"
@@ -30,6 +28,12 @@ enum Language: String, Codable, CaseIterable, Identifiable {
 }
 
 struct WordEntry: Codable {
+    let word: String
+    let language: Language
+}
+
+// A lenient decodable that matches JSON with or without extra fields like `id`
+private struct DecodableWordEntry: Decodable {
     let word: String
     let language: Language
 }
@@ -96,10 +100,11 @@ final class GameViewModel: ObservableObject {
                 return
             }
             let data = try Data(contentsOf: url)
-            let decoded = try JSONDecoder().decode([WordEntry].self, from: data)
-            allWords = decoded
+            let decodedLenient = try JSONDecoder().decode([DecodableWordEntry].self, from: data)
+            let mapped = decodedLenient.map { WordEntry(word: $0.word, language: $0.language) }
+            allWords = mapped
             loadedFromJSON = true
-            print("[Game] Loaded \(decoded.count) words from JSON.")
+            print("[Game] Loaded \(mapped.count) words from JSON (lenient decode).")
         } catch {
             loadedFromJSON = false
             allWords = Self.fallbackWords
