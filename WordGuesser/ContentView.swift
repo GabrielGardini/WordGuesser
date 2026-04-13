@@ -58,6 +58,7 @@ struct ContentView: View {
     @State private var quizItems: [QuizItem] = []
     @State private var currentItem: QuizItem? = nil
     @State private var currentOptions: [String] = [] // exactly 4 options
+    @State private var correctOption: String? = nil
 
     @State private var pressedOption: String? = nil
     @State private var justPressedOption: String? = nil
@@ -224,7 +225,7 @@ struct ContentView: View {
                                 .foregroundStyle(Color(.sRGB, white: 0.12, opacity: 1))
 
                             Text(currentItem?.hint ?? "")
-                                .font(.system(.subheadline, design: .rounded))
+                                .font(.system(.headline, design: .rounded))
                                 .foregroundStyle(.gray)
                         }
                         .frame(maxWidth: .infinity)
@@ -279,7 +280,7 @@ struct ContentView: View {
                                 handleAnswer(option)
                             } label: {
                                 let isHighlighted = (pressedOption == option) || (justPressedOption == option)
-                                let showFeedback = isAnswerLocked && (selectedOption == option)
+                                let showGlobalFeedback = isAnswerLocked
                                 // Main fill: default orange, no feedback colors on lock
                                 Text(option)
                                     .font(.system(size: 18, weight: .semibold, design: .rounded))
@@ -294,12 +295,30 @@ struct ContentView: View {
                                                 .offset(x: 6, y: 6)
 
                                             RoundedRectangle(cornerRadius: 10, style: .continuous)
-                                                .fill(
-                                                    showFeedback
-                                                    ? ((isLastAnswerCorrect ?? false) ? Color.green : Color.red)
-                                                    : Color.orange.opacity(0.95)
-                                                )
-                                                .animation(.easeInOut(duration: 0.15), value: showFeedback)
+                                                .fill({
+                                                    if showGlobalFeedback {
+                                                        let wasCorrect = (isLastAnswerCorrect ?? false)
+                                                        if wasCorrect {
+                                                            // Only the selected (which is the correct one) should be green
+                                                            if selectedOption == option {
+                                                                return Color.green
+                                                            } else {
+                                                                return Color.orange.opacity(0.95)
+                                                            }
+                                                        } else {
+                                                            // Wrong: selected turns red, correct option turns green
+                                                            if selectedOption == option {
+                                                                return Color.red
+                                                            } else if let correct = correctOption, correct == option {
+                                                                return Color.green
+                                                            } else {
+                                                                return Color.orange.opacity(0.95)
+                                                            }
+                                                        }
+                                                    } else {
+                                                        return Color.orange.opacity(0.95)
+                                                    }
+                                                }())
 
                                             // Animated black stroke
                                             RoundedRectangle(cornerRadius: 10, style: .continuous)
@@ -430,8 +449,10 @@ struct ContentView: View {
         currentItem = quizItems[idx]
         if let item = currentItem {
             currentOptions = ["Inglês", "Espanhol", "Italiano", "Francês"]
+            correctOption = languageName(language: item.language)
         } else {
             currentOptions = []
+            correctOption = nil
         }
         // Progress disabled for endless mode
         progress = 0
@@ -583,4 +604,3 @@ func languageName (language: String) -> String {
 #Preview {
     ContentView()
 }
-
